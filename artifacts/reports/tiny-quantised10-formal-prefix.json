@@ -1,0 +1,208 @@
+{
+  "dataset": "MNIST",
+  "split": "test",
+  "selection": "indices 0 through 9999",
+  "epsilon_radii": [
+    "1/10"
+  ],
+  "device": "cpu",
+  "attack_seed": 42,
+  "attack_steps": 100,
+  "attack_restarts": 10,
+  "attack_step_size": "epsilon / 10",
+  "numeric_margin_tolerance": 1e-06,
+  "quantisation_bits": 10,
+  "models": {
+    "tiny-baseline": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9585,
+        "empirical_robust_accuracy": null,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.0009,
+        "stable_relu_fraction": 0.240984375,
+        "formally_verified_accuracy": 0.0,
+        "seconds": 0.9749322760035284,
+        "formal_examples": 1,
+        "formal_results": [
+          {
+            "index": 0,
+            "certificate": "artifacts/certificates/certificate_6aec6d1a4c73a1daee4ae722635d68c059c7f132feb71024605b261c030c6ff8.json",
+            "theorem": null,
+            "status": "bound_inconclusive"
+          }
+        ],
+        "formal_model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1"
+      }
+    ],
+    "tiny-pgd": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.951,
+        "empirical_robust_accuracy": null,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.5665,
+        "stable_relu_fraction": 0.539209375,
+        "formally_verified_accuracy": 1.0,
+        "seconds": 1.1534563909954159,
+        "formal_examples": 1,
+        "formal_results": [
+          {
+            "index": 0,
+            "certificate": "artifacts/certificates/certificate_2b955d4f364c94fe2996d2de157a84504c4480386a6f812ca9afb0c4f97d8391.json",
+            "theorem": "CertifiedMNIST.Example_2b955d4f364c94fe2996d2de157a84504c4480386a6f812ca9afb0c4f97d8391.mnist_test_00000_robust",
+            "status": "verified",
+            "seconds": 585.3643715579965,
+            "log": "artifacts/proofs/Example_2b955d4f364c94fe2996d2de157a84504c4480386a6f812ca9afb0c4f97d8391.log",
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        ],
+        "formal_model_sha256": "c30db5977517763bcfef42fbbe4e24139220d8177ed0130eadc41a9cfd9e3131"
+      }
+    ],
+    "tiny-ibp": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9026,
+        "empirical_robust_accuracy": null,
+        "ibp_certified_accuracy": 0.7078,
+        "dual_certified_accuracy": 0.6887,
+        "stable_relu_fraction": 0.837075,
+        "formally_verified_accuracy": 1.0,
+        "seconds": 1.066727132005326,
+        "formal_examples": 1,
+        "formal_results": [
+          {
+            "index": 0,
+            "certificate": "artifacts/certificates/certificate_f0a586e0b062331f6eb9e0bcdd489f08053f0ac70b75da66b02e2a6461b95324.json",
+            "theorem": "CertifiedMNIST.Example_f0a586e0b062331f6eb9e0bcdd489f08053f0ac70b75da66b02e2a6461b95324.mnist_test_00000_robust",
+            "status": "verified",
+            "seconds": 82.21416485900409,
+            "log": "artifacts/proofs/Example_f0a586e0b062331f6eb9e0bcdd489f08053f0ac70b75da66b02e2a6461b95324.log",
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        ],
+        "formal_model_sha256": "709a563c52c5b2e59034fef1597f61d76d4b44f6f6c4bf4543bc7c947ad0a504"
+      }
+    ],
+    "tiny-dual": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": null,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.7081,
+        "stable_relu_fraction": 0.877825,
+        "formally_verified_accuracy": 1.0,
+        "seconds": 0.797049266002432,
+        "formal_examples": 1,
+        "formal_results": [
+          {
+            "index": 0,
+            "certificate": "artifacts/certificates/certificate_5652e670e2c2b2214320190bc81c658860427d998c5dd1fcb03180b5e1cce758.json",
+            "theorem": "CertifiedMNIST.Example_5652e670e2c2b2214320190bc81c658860427d998c5dd1fcb03180b5e1cce758.mnist_test_00000_robust",
+            "status": "verified",
+            "seconds": 78.15728945100273,
+            "log": "artifacts/proofs/Example_5652e670e2c2b2214320190bc81c658860427d998c5dd1fcb03180b5e1cce758.log",
+            "axioms": [
+              "Classical.choice",
+              "Quot.sound",
+              "propext"
+            ]
+          }
+        ],
+        "formal_model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95"
+      }
+    ]
+  },
+  "training_configs": {
+    "tiny-baseline": {
+      "architecture": "TinyMLP",
+      "method": "baseline",
+      "seed": 42,
+      "batch_size": 128,
+      "epochs": 8,
+      "warmup": 0,
+      "ramp": 0,
+      "epsilon": 0,
+      "robust_weight": 0,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "tiny-pgd": {
+      "architecture": "TinyMLP",
+      "method": "pgd",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 8,
+      "warmup": 1,
+      "ramp": 3,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "tiny-ibp": {
+      "architecture": "TinyMLP",
+      "method": "ibp",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 8,
+      "warmup": 1,
+      "ramp": 3,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "tiny-dual": {
+      "architecture": "TinyMLP",
+      "method": "dual",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 8,
+      "warmup": 1,
+      "ramp": 3,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 3,
+        "torch": "2.15.0+cu132"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "architecture": "TinyMLP",
+  "method": "pgd",
+  "seed": 42,
+  "batch_size": 64,
+  "epochs": 8,
+  "warmup": 1,
+  "ramp": 3,
+  "epsilon": 0.1,
+  "robust_weight": 0.85,
+  "learning_rate": 0.001,
+  "pgd_steps": 7,
+  "workers": 0
+}

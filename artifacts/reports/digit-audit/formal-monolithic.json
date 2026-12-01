@@ -1,0 +1,397 @@
+{
+  "selection": "First held-out indices per digit",
+  "indices": [
+    3,
+    10,
+    2,
+    5,
+    1,
+    35,
+    18,
+    30,
+    4,
+    6,
+    8,
+    15,
+    11,
+    21,
+    0,
+    17,
+    61,
+    84,
+    7,
+    9
+  ],
+  "epsilon": "1/10",
+  "quantisation_bits": 10,
+  "timeout_seconds": 300.0,
+  "models": {
+    "tiny-baseline": [
+      {
+        "index": 3,
+        "digit": 0,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_61944ff2a7bea4a655d6e4c798f2ca5449b61acee7198aa991f04efd8e1ac227.json",
+        "theorem": null,
+        "worst_margin_upper": 8.164496122904767,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 10,
+        "digit": 0,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_a701ca20f1e63db26d2327310c04ffb035044624162357d6afb3cda89381e1bb.json",
+        "theorem": null,
+        "worst_margin_upper": 13.937068814682222,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 2,
+        "digit": 1,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_dfe7a338a15df52fe597454ea7bd855f48586e6c5c73ff532902762df428f8ae.json",
+        "theorem": null,
+        "worst_margin_upper": 20.27613431818857,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 5,
+        "digit": 1,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_e014900935f14a1b558321e153491b056a356766d1355845fd039017dc2670a1.json",
+        "theorem": null,
+        "worst_margin_upper": 17.40957605695089,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 1,
+        "digit": 2,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_e3894adb477995a8c10e37f4aa48f84605e6abe2e6ec1f10b25d35537bde5f5d.json",
+        "theorem": null,
+        "worst_margin_upper": 15.74789301936966,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 35,
+        "digit": 2,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_b6e068c4399a9165e01a8415e1b10b831ff9caf2df26efc198d6eb1c01a19c2d.json",
+        "theorem": null,
+        "worst_margin_upper": 8.216476125119714,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 18,
+        "digit": 3,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_c72a275848582ec154eba9b28c68e2ea3eb5f50477a465fdbc3e7fc0e995684c.json",
+        "theorem": null,
+        "worst_margin_upper": 14.129859287027976,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 30,
+        "digit": 3,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_16c4ee41e99c95b9026f73edb377ebd98e221dfcf0fdf6d458de086e18eb2944.json",
+        "theorem": null,
+        "worst_margin_upper": 12.632769031615721,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 4,
+        "digit": 4,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_a90abce07dcb95953760aa7cabfe697c83c9f2b95e104c8c0077268481a9c087.json",
+        "theorem": null,
+        "worst_margin_upper": 21.900878680855524,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 6,
+        "digit": 4,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_0d0e1ae5137ec796b0478084565d40402c3299925f160e541db9b5e7d13b2b12.json",
+        "theorem": null,
+        "worst_margin_upper": 19.37966225569105,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 8,
+        "digit": 5,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_e987469eda8aa5b12a8db76b5f516813a93ecc0ebb6d1ebd0b2af87e3cdcebc7.json",
+        "theorem": null,
+        "worst_margin_upper": 18.791123048520554,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 15,
+        "digit": 5,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_deb829de9236f2ccc4e1f638d705d73d73bc8f0fb766703f89cb93fbbcf6d805.json",
+        "theorem": null,
+        "worst_margin_upper": 12.716916868160133,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 11,
+        "digit": 6,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_bd951d8104e80d13199193d8896720af646ff68c191bcf18b56122c1454b5a61.json",
+        "theorem": null,
+        "worst_margin_upper": 19.433792284888046,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 21,
+        "digit": 6,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_803ee9f0f7cbceaea512f1686a68900b74b4644d98fe1ef077a9356b6ac8dbb3.json",
+        "theorem": null,
+        "worst_margin_upper": 19.3210466101515,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 0,
+        "digit": 7,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_6aec6d1a4c73a1daee4ae722635d68c059c7f132feb71024605b261c030c6ff8.json",
+        "theorem": null,
+        "worst_margin_upper": 14.389922744892193,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 17,
+        "digit": 7,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_87cea12ed1b26b21c97d279dea3ddd9b23b1b6c18c3a72d47d8a0ebd941a1710.json",
+        "theorem": null,
+        "worst_margin_upper": 13.930855301691441,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 61,
+        "digit": 8,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_5cffb7f67a8f1b04a2d807d44f2159f4c728a84f0caf64138c71734f936ededa.json",
+        "theorem": null,
+        "worst_margin_upper": 20.362123419332146,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 84,
+        "digit": 8,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_208d822db0d628a77f26da3b13b2212d2d4e2cf42a2f8a836bee12fbaa91b140.json",
+        "theorem": null,
+        "worst_margin_upper": 14.231019472656424,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 7,
+        "digit": 9,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_446760edc5b7bb1cf641ce0e93547e48fff16bad0ed8bf67373727b7d2cf239f.json",
+        "theorem": null,
+        "worst_margin_upper": 20.30283852264115,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 9,
+        "digit": 9,
+        "model_sha256": "dea669fa1efb95f15afc3bb15a7b8b980608056e5751b7ab983639c609cdedd1",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_6e458ba2a4d5cecadd0d70da248f93eb5f0b676e43e8748adc5449252a5a67f9.json",
+        "theorem": null,
+        "worst_margin_upper": 11.823843799203399,
+        "status": "bound_inconclusive"
+      }
+    ],
+    "tiny-dual": [
+      {
+        "index": 3,
+        "digit": 0,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_018bfb1b813a2c4794ee39a3a5d3b265263283a19f4f06ea96bab076ea8d6374.json",
+        "theorem": "CertifiedMNIST.Example_018bfb1b813a2c4794ee39a3a5d3b265263283a19f4f06ea96bab076ea8d6374.mnist_test_00003_robust",
+        "worst_margin_upper": -3.5584121417383705,
+        "status": "interrupted_by_memory_limit"
+      },
+      {
+        "index": 10,
+        "digit": 0,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_ef57aec3d73f25bb6ebf0e04c083dd7fa653ce273145d15af58197a5be09a61f.json",
+        "theorem": "CertifiedMNIST.Example_ef57aec3d73f25bb6ebf0e04c083dd7fa653ce273145d15af58197a5be09a61f.mnist_test_00010_robust",
+        "worst_margin_upper": -2.499596810808369,
+        "status": "interrupted_by_memory_limit"
+      },
+      {
+        "index": 2,
+        "digit": 1,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_8783c6515f0f56a41e3d27c005a0715bc7b3e5b354cef50fefeabb50348e003e.json",
+        "theorem": "CertifiedMNIST.Example_8783c6515f0f56a41e3d27c005a0715bc7b3e5b354cef50fefeabb50348e003e.mnist_test_00002_robust",
+        "worst_margin_upper": -2.200826853421849,
+        "status": "not_started"
+      },
+      {
+        "index": 5,
+        "digit": 1,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_374388d6051e035499c2d92ea446e46c08237173d687792b6885cfac0843453e.json",
+        "theorem": "CertifiedMNIST.Example_374388d6051e035499c2d92ea446e46c08237173d687792b6885cfac0843453e.mnist_test_00005_robust",
+        "worst_margin_upper": -3.794413020175055,
+        "status": "not_started"
+      },
+      {
+        "index": 1,
+        "digit": 2,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_0a76b1a15444b2f2908702470207727a6e8e8712f899e698d20debf621799f8b.json",
+        "theorem": null,
+        "worst_margin_upper": 1.394986317590231,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 35,
+        "digit": 2,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_d4ec40d90c855a079b9a89085da7e86a5f1ba8966fbf5d563a6d6ab2a056eee1.json",
+        "theorem": "CertifiedMNIST.Example_d4ec40d90c855a079b9a89085da7e86a5f1ba8966fbf5d563a6d6ab2a056eee1.mnist_test_00035_robust",
+        "worst_margin_upper": -3.4825805459995895,
+        "status": "not_started"
+      },
+      {
+        "index": 18,
+        "digit": 3,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_1ea247ad6c3248e0d5f397078f5f6b7118d3b6a823eff0575f518f2d2d537f2c.json",
+        "theorem": null,
+        "worst_margin_upper": 4.1230603294771715,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 30,
+        "digit": 3,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_8fd9dccc3869921974194ce1ff0e9e87b6118ee0f3d1b1ba0583ee48fdc01a6d.json",
+        "theorem": "CertifiedMNIST.Example_8fd9dccc3869921974194ce1ff0e9e87b6118ee0f3d1b1ba0583ee48fdc01a6d.mnist_test_00030_robust",
+        "worst_margin_upper": -0.08605722793268321,
+        "status": "not_started"
+      },
+      {
+        "index": 4,
+        "digit": 4,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_d3d8c486903cba61a748302cb87a377c3e313d3fcd9df33b7396b9a99fb62b4d.json",
+        "theorem": "CertifiedMNIST.Example_d3d8c486903cba61a748302cb87a377c3e313d3fcd9df33b7396b9a99fb62b4d.mnist_test_00004_robust",
+        "worst_margin_upper": -0.9921166042380164,
+        "status": "not_started"
+      },
+      {
+        "index": 6,
+        "digit": 4,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_67afacd18dfcd29d23fbf9a617be011c1223b90fb5e0278da95f38362d4bf536.json",
+        "theorem": "CertifiedMNIST.Example_67afacd18dfcd29d23fbf9a617be011c1223b90fb5e0278da95f38362d4bf536.mnist_test_00006_robust",
+        "worst_margin_upper": -0.5024845944556492,
+        "status": "not_started"
+      },
+      {
+        "index": 8,
+        "digit": 5,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_adf85fe9112653ac60135d9783f4711cbd3a4f52c93ac04b728080bf783d7206.json",
+        "theorem": null,
+        "worst_margin_upper": 5.295760324431527,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 15,
+        "digit": 5,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_9df3e143ca587ab676c83631c5bf3c5405750daa23624b7baff868d673aa1e3a.json",
+        "theorem": null,
+        "worst_margin_upper": 0.40614427304735373,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 11,
+        "digit": 6,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_988c7bb33731f8acd9cac457150a227902fb9e73a8ae5462780200363c15957c.json",
+        "theorem": null,
+        "worst_margin_upper": 2.0152016981796144,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 21,
+        "digit": 6,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_ef4318ce8f07f31d9f7d87c3e71cc22b0b626735b92733713effae01c089c658.json",
+        "theorem": "CertifiedMNIST.Example_ef4318ce8f07f31d9f7d87c3e71cc22b0b626735b92733713effae01c089c658.mnist_test_00021_robust",
+        "worst_margin_upper": -1.9795299712297152,
+        "status": "not_started"
+      },
+      {
+        "index": 0,
+        "digit": 7,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_5652e670e2c2b2214320190bc81c658860427d998c5dd1fcb03180b5e1cce758.json",
+        "theorem": "CertifiedMNIST.Example_5652e670e2c2b2214320190bc81c658860427d998c5dd1fcb03180b5e1cce758.mnist_test_00000_robust",
+        "worst_margin_upper": -2.9775768511148373,
+        "status": "not_started"
+      },
+      {
+        "index": 17,
+        "digit": 7,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_febffd2eefe433b0aa232bbece05e45dd5fefe9ee75ad3e4fc583a09221e2c8d.json",
+        "theorem": "CertifiedMNIST.Example_febffd2eefe433b0aa232bbece05e45dd5fefe9ee75ad3e4fc583a09221e2c8d.mnist_test_00017_robust",
+        "worst_margin_upper": -2.1072860846184684,
+        "status": "not_started"
+      },
+      {
+        "index": 61,
+        "digit": 8,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_38e497cb5f60c84c52b665b1ad2e0624cf7feb2fb4952ab48a393622c7534963.json",
+        "theorem": null,
+        "worst_margin_upper": 2.3411475920088534,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 84,
+        "digit": 8,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_2230fdce30940d12cdd33ff3292e76fb1f83f5b30bd21e7389ef0d8d53b690ee.json",
+        "theorem": null,
+        "worst_margin_upper": 0.9025535298197401,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 7,
+        "digit": 9,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_42b4c437b8df873dc8b6bd7607e4d1c814d9943264054b45f2e146405973da2b.json",
+        "theorem": null,
+        "worst_margin_upper": 0.5417288815322856,
+        "status": "bound_inconclusive"
+      },
+      {
+        "index": 9,
+        "digit": 9,
+        "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+        "certificate": "artifacts/reports/digit-audit/certificates/certificate_632f51b0bdb4957d29146d5394f9b280ab303ebf00c46b132229758ef2e4408b.json",
+        "theorem": "CertifiedMNIST.Example_632f51b0bdb4957d29146d5394f9b280ab303ebf00c46b132229758ef2e4408b.mnist_test_00009_robust",
+        "worst_margin_upper": -0.7921736137539732,
+        "status": "not_started"
+      }
+    ]
+  },
+  "scope_result": "oom-kill",
+  "memory_max_bytes": 4294967296,
+  "jobs": 2
+}

@@ -1,0 +1,6 @@
+info: certified_mnist: no previous manifest, creating one from scratch
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+info: stderr:
+Cloning into '/home/riv/Code/mnist-robust/formal/.lake/packages/mathlib'...
+fatal: unable to access 'https://github.com/leanprover-community/mathlib4.git/': Could not resolve host: github.com
+error: external command 'git' exited with code 128

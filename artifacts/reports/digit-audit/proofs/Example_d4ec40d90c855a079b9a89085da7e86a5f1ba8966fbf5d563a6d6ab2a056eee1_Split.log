@@ -1,0 +1,3 @@
+'CertifiedMNIST.Example_d4ec40d90c855a079b9a89085da7e86a5f1ba8966fbf5d563a6d6ab2a056eee1_Split.mnist_test_00035_robust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

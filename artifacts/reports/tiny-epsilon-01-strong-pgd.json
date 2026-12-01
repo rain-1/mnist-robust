@@ -1,0 +1,147 @@
+{
+  "dataset": "MNIST",
+  "split": "test",
+  "selection": "indices 0 through 9999",
+  "epsilon_radii": [
+    "1/10"
+  ],
+  "device": "cpu",
+  "attack_seed": 42,
+  "attack_steps": 100,
+  "attack_restarts": 10,
+  "attack_step_size": "epsilon / 10",
+  "numeric_margin_tolerance": 1e-06,
+  "quantisation_bits": null,
+  "models": {
+    "tiny-baseline": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9586,
+        "empirical_robust_accuracy": 0.0269,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.0009,
+        "stable_relu_fraction": 0.24099375,
+        "formally_verified_accuracy": null,
+        "seconds": 18.008790662999672
+      }
+    ],
+    "tiny-pgd": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9507,
+        "empirical_robust_accuracy": 0.7789,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.5667,
+        "stable_relu_fraction": 0.539090625,
+        "formally_verified_accuracy": null,
+        "seconds": 16.02740931000153
+      }
+    ],
+    "tiny-ibp": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9026,
+        "empirical_robust_accuracy": 0.7537,
+        "ibp_certified_accuracy": 0.7073,
+        "dual_certified_accuracy": 0.6885,
+        "stable_relu_fraction": 0.83669375,
+        "formally_verified_accuracy": null,
+        "seconds": 16.701422361998993
+      }
+    ],
+    "tiny-dual": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9073,
+        "empirical_robust_accuracy": 0.7382,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.7083,
+        "stable_relu_fraction": 0.87766875,
+        "formally_verified_accuracy": null,
+        "seconds": 15.565076691003924
+      }
+    ]
+  },
+  "training_configs": {
+    "tiny-baseline": {
+      "architecture": "TinyMLP",
+      "method": "baseline",
+      "seed": 42,
+      "batch_size": 128,
+      "epochs": 8,
+      "warmup": 0,
+      "ramp": 0,
+      "epsilon": 0,
+      "robust_weight": 0,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "tiny-pgd": {
+      "architecture": "TinyMLP",
+      "method": "pgd",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 8,
+      "warmup": 1,
+      "ramp": 3,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "tiny-ibp": {
+      "architecture": "TinyMLP",
+      "method": "ibp",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 8,
+      "warmup": 1,
+      "ramp": 3,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "tiny-dual": {
+      "architecture": "TinyMLP",
+      "method": "dual",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 8,
+      "warmup": 1,
+      "ramp": 3,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 3,
+        "torch": "2.15.0+cu132"
+      }
+    }
+  }
+}

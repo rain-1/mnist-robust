@@ -1,0 +1,9 @@
+tiny-baseline  20 originals and 220 perturbations replayed
+tiny-pgd  20 originals and 220 perturbations replayed
+tiny-ibp  20 originals and 220 perturbations replayed
+tiny-dual  20 originals and 220 perturbations replayed
+baseline  20 originals and 220 perturbations replayed
+pgd  20 originals and 220 perturbations replayed
+ibp  20 originals and 220 perturbations replayed
+dual  20 originals and 220 perturbations replayed
+1760 saved attack candidates recovered the reported predictions

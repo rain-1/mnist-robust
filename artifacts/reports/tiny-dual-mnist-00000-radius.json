@@ -1,0 +1,3174 @@
+{
+  "dataset": "MNIST",
+  "split": "test",
+  "index": 0,
+  "label": 7,
+  "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+  "rounds": 8,
+  "attack_steps": 100,
+  "attack_restarts": 10,
+  "attack_seed": 42,
+  "max_epsilon": {
+    "numerator": "3",
+    "denominator": "10"
+  },
+  "certified_lower_bound": {
+    "numerator": "459",
+    "denominator": "2560"
+  },
+  "attack_upper_bound": {
+    "numerator": "958211189467238017",
+    "denominator": "4593671619917905920"
+  },
+  "lean_status": "verified",
+  "certificate": "artifacts/certificates/certificate_a79881cb8db16f5befa0fe59c6e1fa78382ff16965234ea003d795f4ba931c6d.json",
+  "theorem": "CertifiedMNIST.Example_a79881cb8db16f5befa0fe59c6e1fa78382ff16965234ea003d795f4ba931c6d.mnist_test_00000_robust",
+  "verification": {
+    "status": "verified",
+    "seconds": 135.63281206800457,
+    "log": "artifacts/proofs/Example_a79881cb8db16f5befa0fe59c6e1fa78382ff16965234ea003d795f4ba931c6d.log",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "exact_adversarial": [
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1787793347937707",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "4352927728072539",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1163947320973985",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "2407528242704107",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "6909658766527615",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "961982126287695",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "8701898964910449",
+      "denominator": "72057594037927936"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "5962716234583849",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "6633840884937099",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "2557489917068819",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "2557489917068819",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "2557489917068819",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "2557489917068819",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "2557489917068819",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "2557489917068819",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "2557489917068819",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "2745374464023179",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "8251908067234115",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "1857803835255197",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1951007926808275",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "8591609730303595",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "2657454927180117",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "8591609730303595",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7757395166973825",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "6139327984676809",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "6068683284639625",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "1737935508776107",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "3104986342356997",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "6132567066118589",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "5443231686146785",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "5405092229251433",
+      "denominator": "72057594037927936"
+    },
+    {
+      "numerator": "1951007926808275",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1951007926808275",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7601070020178913",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "6457229134844139",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "2040490503144861",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "72057594037927936"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "913907301916089",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "4211638327998171",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7057709085160205",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "5503525684342151",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "3656784294049151",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "779114996587403",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "3175631042394181",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7128353785197389",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "4211638327998171",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "817025466847311",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "434927843180715",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "5355475365709561",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "6527873834881323",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "72057594037927936"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "820692726213327",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1729104921271459",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "77785057902277",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "3381921845178487",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "5638054165858299",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "1181608495983281",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "5362236284267783",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "1720274333766811",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "339701663069479",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "72057594037927936"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "2507228415397563",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "5143541265598009",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "1137455558460041",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "3081323127403223",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1746766096280755",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "6598518534918507",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "269056963032295",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "5927393884565257",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "967794446578737",
+      "denominator": "1125899906842624"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1503076375634883",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "496203129899845",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "2645795792115299",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "732093648066009",
+      "denominator": "1125899906842624"
+    },
+    {
+      "numerator": "389390965024291",
+      "denominator": "1125899906842624"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "6442189540500209",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "4598666420975197",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "5947676640239919",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    {
+      "numerator": "2970457860840849",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7656671278248783",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "2377702332660351",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "1644179505504089",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1857803835255197",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "68954470397629",
+      "denominator": "2251799813685248"
+    },
+    {
+      "numerator": "6669163234955691",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "4790317765412087",
+      "denominator": "18014398509481984"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "7093031435178797",
+      "denominator": "9007199254740992"
+    },
+    {
+      "numerator": "732093648066009",
+      "denominator": "1125899906842624"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "3076424910896625",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1",
+      "denominator": "1"
+    },
+    {
+      "numerator": "1257323884939131",
+      "denominator": "4503599627370496"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "7515381878174415",
+      "denominator": "36028797018963968"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    },
+    {
+      "numerator": "0",
+      "denominator": "1"
+    }
+  ]
+}

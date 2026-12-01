@@ -1,0 +1,19 @@
+{
+  "architecture": "SmallMLP",
+  "method": "baseline",
+  "seed": 43,
+  "batch_size": 128,
+  "epochs": 30,
+  "warmup": 0,
+  "ramp": 0,
+  "epsilon": 0,
+  "robust_weight": 0,
+  "learning_rate": 0.001,
+  "pgd_steps": 7,
+  "workers": 0,
+  "runtime": {
+    "device": "cpu",
+    "threads": 2,
+    "torch": "2.15.0+cu132"
+  }
+}

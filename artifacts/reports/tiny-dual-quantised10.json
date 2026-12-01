@@ -1,0 +1,147 @@
+{
+  "dataset": "MNIST",
+  "split": "test",
+  "selection": "indices 0 through 9999",
+  "epsilon_radii": [
+    "0",
+    "1/100",
+    "1/40",
+    "1/20",
+    "3/40",
+    "1/10",
+    "3/20",
+    "1/5",
+    "3/10"
+  ],
+  "device": "cpu",
+  "attack_seed": 42,
+  "attack_steps": 10,
+  "attack_restarts": 2,
+  "attack_step_size": "epsilon / 10",
+  "numeric_margin_tolerance": 1e-06,
+  "quantisation_bits": 10,
+  "models": {
+    "tiny-dual": [
+      {
+        "epsilon": 0.0,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.9074,
+        "ibp_certified_accuracy": 0.9074,
+        "dual_certified_accuracy": 0.9074,
+        "stable_relu_fraction": 1.0,
+        "formally_verified_accuracy": null,
+        "seconds": 0.9205090940013179
+      },
+      {
+        "epsilon": 0.01,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.8972,
+        "ibp_certified_accuracy": 0.7779,
+        "dual_certified_accuracy": 0.8962,
+        "stable_relu_fraction": 0.98684375,
+        "formally_verified_accuracy": null,
+        "seconds": 2.5853501559977303
+      },
+      {
+        "epsilon": 0.025,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.8789,
+        "ibp_certified_accuracy": 0.4322,
+        "dual_certified_accuracy": 0.8761,
+        "stable_relu_fraction": 0.968978125,
+        "formally_verified_accuracy": null,
+        "seconds": 1.8743024020004668
+      },
+      {
+        "epsilon": 0.05,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.8462,
+        "ibp_certified_accuracy": 0.0444,
+        "dual_certified_accuracy": 0.8386,
+        "stable_relu_fraction": 0.9403125,
+        "formally_verified_accuracy": null,
+        "seconds": 1.767014876997564
+      },
+      {
+        "epsilon": 0.075,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.8026,
+        "ibp_certified_accuracy": 0.0005,
+        "dual_certified_accuracy": 0.7821,
+        "stable_relu_fraction": 0.91075625,
+        "formally_verified_accuracy": null,
+        "seconds": 1.9572241040004883
+      },
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.744,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.7081,
+        "stable_relu_fraction": 0.877825,
+        "formally_verified_accuracy": null,
+        "seconds": 1.8157430220016977
+      },
+      {
+        "epsilon": 0.15,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.5977,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.4835,
+        "stable_relu_fraction": 0.80416875,
+        "formally_verified_accuracy": null,
+        "seconds": 1.7878050660001463
+      },
+      {
+        "epsilon": 0.2,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.3761,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.1575,
+        "stable_relu_fraction": 0.718590625,
+        "formally_verified_accuracy": null,
+        "seconds": 1.662961866997648
+      },
+      {
+        "epsilon": 0.3,
+        "examples": 10000,
+        "clean_accuracy": 0.9074,
+        "empirical_robust_accuracy": 0.0206,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.0022,
+        "stable_relu_fraction": 0.524790625,
+        "formally_verified_accuracy": null,
+        "seconds": 1.9712842439985252
+      }
+    ]
+  },
+  "training_configs": {
+    "tiny-dual": {
+      "architecture": "TinyMLP",
+      "method": "dual",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 8,
+      "warmup": 1,
+      "ramp": 3,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 3,
+        "torch": "2.15.0+cu132"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Running as unit: mnist-digit-lean-serial.scope; invocation ID: 1a3c50af0334405fad62489d431136dd
+tiny-baseline  0/20 exact bounds passed
+tiny-dual  12/20 exact bounds passed
+tiny-dual  digit 0 index 3  verified

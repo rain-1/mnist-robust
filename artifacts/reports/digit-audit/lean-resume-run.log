@@ -1,0 +1,16 @@
+Running as unit: mnist-digit-lean-resume.scope; invocation ID: 74251d902e83438f97efdd1147d0df6d
+tiny-baseline  0/20 exact bounds passed
+tiny-dual  12/20 exact bounds passed
+tiny-dual  digit 0 index 10  verified
+tiny-dual  digit 1 index 2  verified
+tiny-dual  digit 2 index 35  verified
+tiny-dual  digit 3 index 30  verified
+tiny-dual  digit 4 index 4  verified
+tiny-dual  digit 6 index 21  verified
+tiny-dual  digit 7 index 0  verified
+tiny-dual  digit 9 index 9  verified
+tiny-dual  digit 1 index 5  verified
+tiny-dual  digit 4 index 6  verified
+tiny-dual  digit 7 index 17  verified
+Dec 01 20:55:54 goblin systemd[1701]: Started mnist-digit-lean-resume.scope - [systemd-run] /usr/bin/env CERTIFIED_MNIST_MATHLIB_BUILD=/home/riv/Code/mnist-robust/formal/.lake/cached-mathlib OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 nice -n 5 .venv/bin/python -m scripts.audit_digits formal --resume --models artifacts/models/tiny-baseline.pt artifacts/models/tiny-dual.pt --jobs 2 --timeout 300.
+Dec 01 21:07:33 goblin systemd[1701]: mnist-digit-lean-resume.scope: Consumed 21min 44.984s CPU time, 7.3G memory peak.

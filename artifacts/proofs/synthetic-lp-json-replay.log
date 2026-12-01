@@ -1,0 +1,14 @@
+{
+  "theorem": "CertifiedMNIST.Example_39b8ee85a8281f296a410bf961a59947bfd098741425c9ba2a8f7a47cefd8af1.mnist_test_00000_robust",
+  "status": "verified",
+  "seconds": 17.204144688002998,
+  "log": "/tmp/mnist-lp-replay-Nyq9yq/proofs/Example_39b8ee85a8281f296a410bf961a59947bfd098741425c9ba2a8f7a47cefd8af1.log",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
+'CertifiedMNIST.Example_39b8ee85a8281f296a410bf961a59947bfd098741425c9ba2a8f7a47cefd8af1.mnist_test_00000_robust' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

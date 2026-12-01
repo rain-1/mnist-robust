@@ -1,0 +1,14 @@
+{
+  "architecture": "SmallMLP",
+  "method": "dual",
+  "seed": 42,
+  "batch_size": 64,
+  "epochs": 60,
+  "warmup": 5,
+  "ramp": 30,
+  "epsilon": 0.1,
+  "robust_weight": 0.85,
+  "learning_rate": 0.001,
+  "pgd_steps": 7,
+  "workers": 0
+}

@@ -1,0 +1,5013 @@
+{
+  "dataset": "MNIST",
+  "split": "test",
+  "epsilon": "1/10",
+  "model_sha256": "180069d08a87f696c22ec0130b7389461ee87da3c94f19f5e8ea35e123b9dc95",
+  "quantisation_bits": 10,
+  "examples": [
+    {
+      "index": 0,
+      "bound_passed": true,
+      "seconds": 0.17391651900106808
+    },
+    {
+      "index": 1,
+      "bound_passed": false,
+      "seconds": 0.17228639100358123
+    },
+    {
+      "index": 2,
+      "bound_passed": true,
+      "seconds": 0.18137326799478615
+    },
+    {
+      "index": 3,
+      "bound_passed": true,
+      "seconds": 0.16991031000361545
+    },
+    {
+      "index": 4,
+      "bound_passed": true,
+      "seconds": 0.17208371099695796
+    },
+    {
+      "index": 5,
+      "bound_passed": true,
+      "seconds": 0.17171380899526412
+    },
+    {
+      "index": 6,
+      "bound_passed": true,
+      "seconds": 0.1759135289976257
+    },
+    {
+      "index": 7,
+      "bound_passed": false,
+      "seconds": 0.1766842799988808
+    },
+    {
+      "index": 8,
+      "bound_passed": false,
+      "seconds": 0.1627392209993559
+    },
+    {
+      "index": 9,
+      "bound_passed": true,
+      "seconds": 0.24787487099820282
+    },
+    {
+      "index": 10,
+      "bound_passed": true,
+      "seconds": 0.14748892300121952
+    },
+    {
+      "index": 11,
+      "bound_passed": false,
+      "seconds": 0.1868535979956505
+    },
+    {
+      "index": 12,
+      "bound_passed": true,
+      "seconds": 0.1685405410025851
+    },
+    {
+      "index": 13,
+      "bound_passed": true,
+      "seconds": 0.16081588000088232
+    },
+    {
+      "index": 14,
+      "bound_passed": true,
+      "seconds": 0.1768000289957854
+    },
+    {
+      "index": 15,
+      "bound_passed": false,
+      "seconds": 0.16577841200341936
+    },
+    {
+      "index": 16,
+      "bound_passed": true,
+      "seconds": 0.17146067899739137
+    },
+    {
+      "index": 17,
+      "bound_passed": true,
+      "seconds": 0.172942940997018
+    },
+    {
+      "index": 18,
+      "bound_passed": false,
+      "seconds": 0.1636666799968225
+    },
+    {
+      "index": 19,
+      "bound_passed": true,
+      "seconds": 0.17832007900142344
+    },
+    {
+      "index": 20,
+      "bound_passed": true,
+      "seconds": 0.16604391099826898
+    },
+    {
+      "index": 21,
+      "bound_passed": true,
+      "seconds": 0.17560876900097355
+    },
+    {
+      "index": 22,
+      "bound_passed": false,
+      "seconds": 0.16462042199418647
+    },
+    {
+      "index": 23,
+      "bound_passed": true,
+      "seconds": 0.1714668200002052
+    },
+    {
+      "index": 24,
+      "bound_passed": true,
+      "seconds": 0.17539057999965735
+    },
+    {
+      "index": 25,
+      "bound_passed": true,
+      "seconds": 0.15040649200091138
+    },
+    {
+      "index": 26,
+      "bound_passed": true,
+      "seconds": 0.1776462289999472
+    },
+    {
+      "index": 27,
+      "bound_passed": true,
+      "seconds": 0.15818540200416464
+    },
+    {
+      "index": 28,
+      "bound_passed": true,
+      "seconds": 0.1495443419989897
+    },
+    {
+      "index": 29,
+      "bound_passed": true,
+      "seconds": 0.16983971100125927
+    },
+    {
+      "index": 30,
+      "bound_passed": true,
+      "seconds": 0.16461215999879641
+    },
+    {
+      "index": 31,
+      "bound_passed": true,
+      "seconds": 0.1687315109957126
+    },
+    {
+      "index": 32,
+      "bound_passed": false,
+      "seconds": 0.16012980099912966
+    },
+    {
+      "index": 33,
+      "bound_passed": false,
+      "seconds": 0.16992534099699697
+    },
+    {
+      "index": 34,
+      "bound_passed": true,
+      "seconds": 0.17740582899568835
+    },
+    {
+      "index": 35,
+      "bound_passed": true,
+      "seconds": 0.15956183199887164
+    },
+    {
+      "index": 36,
+      "bound_passed": true,
+      "seconds": 0.2571867190054036
+    },
+    {
+      "index": 37,
+      "bound_passed": true,
+      "seconds": 0.1742027610016521
+    },
+    {
+      "index": 38,
+      "bound_passed": false,
+      "seconds": 0.16152042199973948
+    },
+    {
+      "index": 39,
+      "bound_passed": true,
+      "seconds": 0.17550166900036857
+    },
+    {
+      "index": 40,
+      "bound_passed": true,
+      "seconds": 0.18220757900417084
+    },
+    {
+      "index": 41,
+      "bound_passed": true,
+      "seconds": 0.17382199900021078
+    },
+    {
+      "index": 42,
+      "bound_passed": true,
+      "seconds": 0.16783557100279722
+    },
+    {
+      "index": 43,
+      "bound_passed": false,
+      "seconds": 0.17854415899637388
+    },
+    {
+      "index": 44,
+      "bound_passed": false,
+      "seconds": 0.16026036199764349
+    },
+    {
+      "index": 45,
+      "bound_passed": true,
+      "seconds": 0.17060859000048367
+    },
+    {
+      "index": 46,
+      "bound_passed": true,
+      "seconds": 0.16785277099552331
+    },
+    {
+      "index": 47,
+      "bound_passed": false,
+      "seconds": 0.1757874500035541
+    },
+    {
+      "index": 48,
+      "bound_passed": true,
+      "seconds": 0.16210822100401856
+    },
+    {
+      "index": 49,
+      "bound_passed": true,
+      "seconds": 0.17135596000298392
+    },
+    {
+      "index": 50,
+      "bound_passed": true,
+      "seconds": 0.1735387200023979
+    },
+    {
+      "index": 51,
+      "bound_passed": true,
+      "seconds": 0.16997858099784935
+    },
+    {
+      "index": 52,
+      "bound_passed": false,
+      "seconds": 0.1665497710055206
+    },
+    {
+      "index": 53,
+      "bound_passed": true,
+      "seconds": 0.173683629000152
+    },
+    {
+      "index": 54,
+      "bound_passed": false,
+      "seconds": 0.16187288199580507
+    },
+    {
+      "index": 55,
+      "bound_passed": true,
+      "seconds": 0.16596060000301804
+    },
+    {
+      "index": 56,
+      "bound_passed": true,
+      "seconds": 0.15859218200057512
+    },
+    {
+      "index": 57,
+      "bound_passed": true,
+      "seconds": 0.18136303999926895
+    },
+    {
+      "index": 58,
+      "bound_passed": true,
+      "seconds": 0.16421863999858033
+    },
+    {
+      "index": 59,
+      "bound_passed": false,
+      "seconds": 0.1594516930053942
+    },
+    {
+      "index": 60,
+      "bound_passed": true,
+      "seconds": 0.1694573099957779
+    },
+    {
+      "index": 61,
+      "bound_passed": false,
+      "seconds": 0.1667612410019501
+    },
+    {
+      "index": 62,
+      "bound_passed": false,
+      "seconds": 0.17254612000397174
+    },
+    {
+      "index": 63,
+      "bound_passed": false,
+      "seconds": 0.1625052820018027
+    },
+    {
+      "index": 64,
+      "bound_passed": false,
+      "seconds": 0.2502051510018646
+    },
+    {
+      "index": 65,
+      "bound_passed": false,
+      "seconds": 0.17323453899734886
+    },
+    {
+      "index": 66,
+      "bound_passed": false,
+      "seconds": 0.17103491099987878
+    },
+    {
+      "index": 67,
+      "bound_passed": true,
+      "seconds": 0.17636733000108507
+    },
+    {
+      "index": 68,
+      "bound_passed": true,
+      "seconds": 0.16275766100443434
+    },
+    {
+      "index": 69,
+      "bound_passed": true,
+      "seconds": 0.16418339100346202
+    },
+    {
+      "index": 70,
+      "bound_passed": true,
+      "seconds": 0.1750566409973544
+    },
+    {
+      "index": 71,
+      "bound_passed": true,
+      "seconds": 0.1454705020005349
+    },
+    {
+      "index": 72,
+      "bound_passed": true,
+      "seconds": 0.1583274229997187
+    },
+    {
+      "index": 73,
+      "bound_passed": false,
+      "seconds": 0.16627054100536043
+    },
+    {
+      "index": 74,
+      "bound_passed": true,
+      "seconds": 0.17434866999974474
+    },
+    {
+      "index": 75,
+      "bound_passed": false,
+      "seconds": 0.1746582790001412
+    },
+    {
+      "index": 76,
+      "bound_passed": true,
+      "seconds": 0.16888846100482624
+    },
+    {
+      "index": 77,
+      "bound_passed": false,
+      "seconds": 0.1718209110040334
+    },
+    {
+      "index": 78,
+      "bound_passed": false,
+      "seconds": 0.17164636099914787
+    },
+    {
+      "index": 79,
+      "bound_passed": true,
+      "seconds": 0.1715493890005746
+    },
+    {
+      "index": 80,
+      "bound_passed": false,
+      "seconds": 0.17481679099728353
+    },
+    {
+      "index": 81,
+      "bound_passed": true,
+      "seconds": 0.1693559900013497
+    },
+    {
+      "index": 82,
+      "bound_passed": true,
+      "seconds": 0.15550659299333347
+    },
+    {
+      "index": 83,
+      "bound_passed": true,
+      "seconds": 0.17673615000239806
+    },
+    {
+      "index": 84,
+      "bound_passed": false,
+      "seconds": 0.1740429290002794
+    },
+    {
+      "index": 85,
+      "bound_passed": true,
+      "seconds": 0.16566300200065598
+    },
+    {
+      "index": 86,
+      "bound_passed": true,
+      "seconds": 0.17514582999865524
+    },
+    {
+      "index": 87,
+      "bound_passed": false,
+      "seconds": 0.15442880299815442
+    },
+    {
+      "index": 88,
+      "bound_passed": true,
+      "seconds": 0.16036978199554142
+    },
+    {
+      "index": 89,
+      "bound_passed": true,
+      "seconds": 0.16668052000022726
+    },
+    {
+      "index": 90,
+      "bound_passed": true,
+      "seconds": 0.1687623510006233
+    },
+    {
+      "index": 91,
+      "bound_passed": true,
+      "seconds": 0.26011712099716533
+    },
+    {
+      "index": 92,
+      "bound_passed": false,
+      "seconds": 0.17343182900367538
+    },
+    {
+      "index": 93,
+      "bound_passed": true,
+      "seconds": 0.16331607200118015
+    },
+    {
+      "index": 94,
+      "bound_passed": true,
+      "seconds": 0.1727486410018173
+    },
+    {
+      "index": 95,
+      "bound_passed": true,
+      "seconds": 0.16818249099742388
+    },
+    {
+      "index": 96,
+      "bound_passed": true,
+      "seconds": 0.1705044699992868
+    },
+    {
+      "index": 97,
+      "bound_passed": false,
+      "seconds": 0.1706202210043557
+    },
+    {
+      "index": 98,
+      "bound_passed": true,
+      "seconds": 0.16579966199788032
+    },
+    {
+      "index": 99,
+      "bound_passed": true,
+      "seconds": 0.16362041000684258
+    },
+    {
+      "index": 100,
+      "bound_passed": true,
+      "seconds": 0.17297468100150581
+    },
+    {
+      "index": 101,
+      "bound_passed": true,
+      "seconds": 0.1583445220021531
+    },
+    {
+      "index": 102,
+      "bound_passed": true,
+      "seconds": 0.17076219100272283
+    },
+    {
+      "index": 103,
+      "bound_passed": true,
+      "seconds": 0.1671216809991165
+    },
+    {
+      "index": 104,
+      "bound_passed": true,
+      "seconds": 0.1677811510016909
+    },
+    {
+      "index": 105,
+      "bound_passed": true,
+      "seconds": 0.16695636099757394
+    },
+    {
+      "index": 106,
+      "bound_passed": true,
+      "seconds": 0.15955250200204318
+    },
+    {
+      "index": 107,
+      "bound_passed": true,
+      "seconds": 0.16831317100150045
+    },
+    {
+      "index": 108,
+      "bound_passed": true,
+      "seconds": 0.16050078199623385
+    },
+    {
+      "index": 109,
+      "bound_passed": true,
+      "seconds": 0.16864542000257643
+    },
+    {
+      "index": 110,
+      "bound_passed": false,
+      "seconds": 0.17664055000204826
+    },
+    {
+      "index": 111,
+      "bound_passed": false,
+      "seconds": 0.1710334809977212
+    },
+    {
+      "index": 112,
+      "bound_passed": false,
+      "seconds": 0.16221535200020298
+    },
+    {
+      "index": 113,
+      "bound_passed": true,
+      "seconds": 0.16462800100271124
+    },
+    {
+      "index": 114,
+      "bound_passed": false,
+      "seconds": 0.17532324000057997
+    },
+    {
+      "index": 115,
+      "bound_passed": false,
+      "seconds": 0.16242419199988944
+    },
+    {
+      "index": 116,
+      "bound_passed": true,
+      "seconds": 0.17151646099955542
+    },
+    {
+      "index": 117,
+      "bound_passed": true,
+      "seconds": 0.17508740999619476
+    },
+    {
+      "index": 118,
+      "bound_passed": true,
+      "seconds": 0.2597966009998345
+    },
+    {
+      "index": 119,
+      "bound_passed": false,
+      "seconds": 0.16398544199910248
+    },
+    {
+      "index": 120,
+      "bound_passed": true,
+      "seconds": 0.16485423099948093
+    },
+    {
+      "index": 121,
+      "bound_passed": false,
+      "seconds": 0.16499476200260688
+    },
+    {
+      "index": 122,
+      "bound_passed": true,
+      "seconds": 0.17691578000085428
+    },
+    {
+      "index": 123,
+      "bound_passed": true,
+      "seconds": 0.1669529610007885
+    },
+    {
+      "index": 124,
+      "bound_passed": false,
+      "seconds": 0.1643903020012658
+    },
+    {
+      "index": 125,
+      "bound_passed": true,
+      "seconds": 0.1627904210035922
+    },
+    {
+      "index": 126,
+      "bound_passed": false,
+      "seconds": 0.1614681820065016
+    },
+    {
+      "index": 127,
+      "bound_passed": true,
+      "seconds": 0.16532294200442266
+    },
+    {
+      "index": 128,
+      "bound_passed": true,
+      "seconds": 0.17295261999970535
+    },
+    {
+      "index": 129,
+      "bound_passed": true,
+      "seconds": 0.17142953100119485
+    },
+    {
+      "index": 130,
+      "bound_passed": true,
+      "seconds": 0.1616354420038988
+    },
+    {
+      "index": 131,
+      "bound_passed": true,
+      "seconds": 0.16254431099514477
+    },
+    {
+      "index": 132,
+      "bound_passed": true,
+      "seconds": 0.1650517320013023
+    },
+    {
+      "index": 133,
+      "bound_passed": false,
+      "seconds": 0.16134838199650403
+    },
+    {
+      "index": 134,
+      "bound_passed": true,
+      "seconds": 0.16975790099968435
+    },
+    {
+      "index": 135,
+      "bound_passed": true,
+      "seconds": 0.17298185999970883
+    },
+    {
+      "index": 136,
+      "bound_passed": true,
+      "seconds": 0.16478711200034013
+    },
+    {
+      "index": 137,
+      "bound_passed": true,
+      "seconds": 0.16961897200235398
+    },
+    {
+      "index": 138,
+      "bound_passed": true,
+      "seconds": 0.16303881099884165
+    },
+    {
+      "index": 139,
+      "bound_passed": true,
+      "seconds": 0.15736133299651556
+    },
+    {
+      "index": 140,
+      "bound_passed": true,
+      "seconds": 0.16607101100089494
+    },
+    {
+      "index": 141,
+      "bound_passed": true,
+      "seconds": 0.17919194999558385
+    },
+    {
+      "index": 142,
+      "bound_passed": false,
+      "seconds": 0.16724417099612765
+    },
+    {
+      "index": 143,
+      "bound_passed": true,
+      "seconds": 0.18851741900289198
+    },
+    {
+      "index": 144,
+      "bound_passed": false,
+      "seconds": 0.17601047099742573
+    },
+    {
+      "index": 145,
+      "bound_passed": true,
+      "seconds": 0.17432859000109602
+    },
+    {
+      "index": 146,
+      "bound_passed": true,
+      "seconds": 0.2542493610017118
+    },
+    {
+      "index": 147,
+      "bound_passed": true,
+      "seconds": 0.15658206400257768
+    },
+    {
+      "index": 148,
+      "bound_passed": true,
+      "seconds": 0.16737808099424
+    },
+    {
+      "index": 149,
+      "bound_passed": false,
+      "seconds": 0.1773388400033582
+    },
+    {
+      "index": 150,
+      "bound_passed": true,
+      "seconds": 0.16632569099601824
+    },
+    {
+      "index": 151,
+      "bound_passed": false,
+      "seconds": 0.16571217100135982
+    },
+    {
+      "index": 152,
+      "bound_passed": true,
+      "seconds": 0.17280780099827098
+    },
+    {
+      "index": 153,
+      "bound_passed": true,
+      "seconds": 0.16592869199666893
+    },
+    {
+      "index": 154,
+      "bound_passed": true,
+      "seconds": 0.17288717100018403
+    },
+    {
+      "index": 155,
+      "bound_passed": true,
+      "seconds": 0.1596976619985071
+    },
+    {
+      "index": 156,
+      "bound_passed": false,
+      "seconds": 0.16762208100408316
+    },
+    {
+      "index": 157,
+      "bound_passed": true,
+      "seconds": 0.17429850099870237
+    },
+    {
+      "index": 158,
+      "bound_passed": false,
+      "seconds": 0.1635261219998938
+    },
+    {
+      "index": 159,
+      "bound_passed": false,
+      "seconds": 0.1670006310014287
+    },
+    {
+      "index": 160,
+      "bound_passed": true,
+      "seconds": 0.17326606099959463
+    },
+    {
+      "index": 161,
+      "bound_passed": true,
+      "seconds": 0.16964963099599117
+    },
+    {
+      "index": 162,
+      "bound_passed": true,
+      "seconds": 0.17148496199661167
+    },
+    {
+      "index": 163,
+      "bound_passed": true,
+      "seconds": 0.1776274090007064
+    },
+    {
+      "index": 164,
+      "bound_passed": false,
+      "seconds": 0.16909944099461427
+    },
+    {
+      "index": 165,
+      "bound_passed": true,
+      "seconds": 0.16008942200278398
+    },
+    {
+      "index": 166,
+      "bound_passed": true,
+      "seconds": 0.168924933001108
+    },
+    {
+      "index": 167,
+      "bound_passed": false,
+      "seconds": 0.16757705099735176
+    },
+    {
+      "index": 168,
+      "bound_passed": true,
+      "seconds": 0.17891204999614274
+    },
+    {
+      "index": 169,
+      "bound_passed": true,
+      "seconds": 0.17840007999620866
+    },
+    {
+      "index": 170,
+      "bound_passed": true,
+      "seconds": 0.17768595999950776
+    },
+    {
+      "index": 171,
+      "bound_passed": false,
+      "seconds": 0.1638476919979439
+    },
+    {
+      "index": 172,
+      "bound_passed": false,
+      "seconds": 0.1640246829992975
+    },
+    {
+      "index": 173,
+      "bound_passed": true,
+      "seconds": 0.25097871199977817
+    },
+    {
+      "index": 174,
+      "bound_passed": true,
+      "seconds": 0.17207933100144146
+    },
+    {
+      "index": 175,
+      "bound_passed": false,
+      "seconds": 0.176457230001688
+    },
+    {
+      "index": 176,
+      "bound_passed": true,
+      "seconds": 0.19999659799941583
+    },
+    {
+      "index": 177,
+      "bound_passed": true,
+      "seconds": 0.1848440390022006
+    },
+    {
+      "index": 178,
+      "bound_passed": true,
+      "seconds": 0.18538011999771697
+    },
+    {
+      "index": 179,
+      "bound_passed": true,
+      "seconds": 0.1833139000009396
+    },
+    {
+      "index": 180,
+      "bound_passed": true,
+      "seconds": 0.1792895899998257
+    },
+    {
+      "index": 181,
+      "bound_passed": true,
+      "seconds": 0.17433683100534836
+    },
+    {
+      "index": 182,
+      "bound_passed": false,
+      "seconds": 0.1593316220023553
+    },
+    {
+      "index": 183,
+      "bound_passed": true,
+      "seconds": 0.14074128499487415
+    },
+    {
+      "index": 184,
+      "bound_passed": false,
+      "seconds": 0.16812630100321257
+    },
+    {
+      "index": 185,
+      "bound_passed": false,
+      "seconds": 0.16230458200152498
+    },
+    {
+      "index": 186,
+      "bound_passed": true,
+      "seconds": 0.14974907400028314
+    },
+    {
+      "index": 187,
+      "bound_passed": false,
+      "seconds": 0.15715231299691368
+    },
+    {
+      "index": 188,
+      "bound_passed": true,
+      "seconds": 0.16510561099858023
+    },
+    {
+      "index": 189,
+      "bound_passed": true,
+      "seconds": 0.174381272001483
+    },
+    {
+      "index": 190,
+      "bound_passed": true,
+      "seconds": 0.16414761100168107
+    },
+    {
+      "index": 191,
+      "bound_passed": true,
+      "seconds": 0.16551950199936982
+    },
+    {
+      "index": 192,
+      "bound_passed": true,
+      "seconds": 0.15863554300449323
+    },
+    {
+      "index": 193,
+      "bound_passed": false,
+      "seconds": 0.1647560820056242
+    },
+    {
+      "index": 194,
+      "bound_passed": true,
+      "seconds": 0.15868300200236263
+    },
+    {
+      "index": 195,
+      "bound_passed": false,
+      "seconds": 0.1655533720040694
+    },
+    {
+      "index": 196,
+      "bound_passed": true,
+      "seconds": 0.16253519200108713
+    },
+    {
+      "index": 197,
+      "bound_passed": true,
+      "seconds": 0.1559673540032236
+    },
+    {
+      "index": 198,
+      "bound_passed": true,
+      "seconds": 0.1663226310047321
+    },
+    {
+      "index": 199,
+      "bound_passed": true,
+      "seconds": 0.1647752720018616
+    },
+    {
+      "index": 200,
+      "bound_passed": true,
+      "seconds": 0.23520944499614416
+    },
+    {
+      "index": 201,
+      "bound_passed": true,
+      "seconds": 0.1556383819988696
+    },
+    {
+      "index": 202,
+      "bound_passed": true,
+      "seconds": 0.16562484199675964
+    },
+    {
+      "index": 203,
+      "bound_passed": true,
+      "seconds": 0.17324882100365357
+    },
+    {
+      "index": 204,
+      "bound_passed": true,
+      "seconds": 0.17597318099433323
+    },
+    {
+      "index": 205,
+      "bound_passed": true,
+      "seconds": 0.16066994300490478
+    },
+    {
+      "index": 206,
+      "bound_passed": true,
+      "seconds": 0.16039334199740551
+    },
+    {
+      "index": 207,
+      "bound_passed": true,
+      "seconds": 0.16051351300120587
+    },
+    {
+      "index": 208,
+      "bound_passed": true,
+      "seconds": 0.15453419199911878
+    },
+    {
+      "index": 209,
+      "bound_passed": true,
+      "seconds": 0.16471551299764542
+    },
+    {
+      "index": 210,
+      "bound_passed": true,
+      "seconds": 0.1602679520001402
+    },
+    {
+      "index": 211,
+      "bound_passed": false,
+      "seconds": 0.16723119100061012
+    },
+    {
+      "index": 212,
+      "bound_passed": false,
+      "seconds": 0.16257112300081644
+    },
+    {
+      "index": 213,
+      "bound_passed": false,
+      "seconds": 0.17203735200018855
+    },
+    {
+      "index": 214,
+      "bound_passed": true,
+      "seconds": 0.16803038099897094
+    },
+    {
+      "index": 215,
+      "bound_passed": true,
+      "seconds": 0.16015971199522028
+    },
+    {
+      "index": 216,
+      "bound_passed": true,
+      "seconds": 0.1611156629951438
+    },
+    {
+      "index": 217,
+      "bound_passed": false,
+      "seconds": 0.16410608199657872
+    },
+    {
+      "index": 218,
+      "bound_passed": false,
+      "seconds": 0.16607124199799728
+    },
+    {
+      "index": 219,
+      "bound_passed": false,
+      "seconds": 0.16433799299556995
+    },
+    {
+      "index": 220,
+      "bound_passed": false,
+      "seconds": 0.1598831019946374
+    },
+    {
+      "index": 221,
+      "bound_passed": true,
+      "seconds": 0.15486087299359497
+    },
+    {
+      "index": 222,
+      "bound_passed": true,
+      "seconds": 0.16145031199994264
+    },
+    {
+      "index": 223,
+      "bound_passed": true,
+      "seconds": 0.17074163199868053
+    },
+    {
+      "index": 224,
+      "bound_passed": true,
+      "seconds": 0.18229486000200268
+    },
+    {
+      "index": 225,
+      "bound_passed": true,
+      "seconds": 0.15056648400059203
+    },
+    {
+      "index": 226,
+      "bound_passed": true,
+      "seconds": 0.17538117000367492
+    },
+    {
+      "index": 227,
+      "bound_passed": true,
+      "seconds": 0.16649237299861852
+    },
+    {
+      "index": 228,
+      "bound_passed": true,
+      "seconds": 0.2552895710032317
+    },
+    {
+      "index": 229,
+      "bound_passed": true,
+      "seconds": 0.17112606199953007
+    },
+    {
+      "index": 230,
+      "bound_passed": false,
+      "seconds": 0.1586531040011323
+    },
+    {
+      "index": 231,
+      "bound_passed": true,
+      "seconds": 0.16402546100289328
+    },
+    {
+      "index": 232,
+      "bound_passed": false,
+      "seconds": 0.17569711100077257
+    },
+    {
+      "index": 233,
+      "bound_passed": false,
+      "seconds": 0.1714555620055762
+    },
+    {
+      "index": 234,
+      "bound_passed": true,
+      "seconds": 0.1656178120028926
+    },
+    {
+      "index": 235,
+      "bound_passed": false,
+      "seconds": 0.16694784200080903
+    },
+    {
+      "index": 236,
+      "bound_passed": true,
+      "seconds": 0.16461981199972797
+    },
+    {
+      "index": 237,
+      "bound_passed": true,
+      "seconds": 0.16079436199652264
+    },
+    {
+      "index": 238,
+      "bound_passed": true,
+      "seconds": 0.1678648829984013
+    },
+    {
+      "index": 239,
+      "bound_passed": true,
+      "seconds": 0.17073468000307912
+    },
+    {
+      "index": 240,
+      "bound_passed": true,
+      "seconds": 0.1626338729984127
+    },
+    {
+      "index": 241,
+      "bound_passed": false,
+      "seconds": 0.15993492299458012
+    },
+    {
+      "index": 242,
+      "bound_passed": false,
+      "seconds": 0.16567235199909192
+    },
+    {
+      "index": 243,
+      "bound_passed": false,
+      "seconds": 0.17031052200036356
+    },
+    {
+      "index": 244,
+      "bound_passed": false,
+      "seconds": 0.17356139099865686
+    },
+    {
+      "index": 245,
+      "bound_passed": false,
+      "seconds": 0.15885298300418071
+    },
+    {
+      "index": 246,
+      "bound_passed": true,
+      "seconds": 0.15795261299354024
+    },
+    {
+      "index": 247,
+      "bound_passed": false,
+      "seconds": 0.17206416199769592
+    },
+    {
+      "index": 248,
+      "bound_passed": true,
+      "seconds": 0.16427860200201394
+    },
+    {
+      "index": 249,
+      "bound_passed": false,
+      "seconds": 0.17865565000101924
+    },
+    {
+      "index": 250,
+      "bound_passed": false,
+      "seconds": 0.17019623200030765
+    },
+    {
+      "index": 251,
+      "bound_passed": true,
+      "seconds": 0.18295137099630665
+    },
+    {
+      "index": 252,
+      "bound_passed": true,
+      "seconds": 0.1720136809963151
+    },
+    {
+      "index": 253,
+      "bound_passed": true,
+      "seconds": 0.18329321099736262
+    },
+    {
+      "index": 254,
+      "bound_passed": true,
+      "seconds": 0.18113974999869242
+    },
+    {
+      "index": 255,
+      "bound_passed": true,
+      "seconds": 0.2664862310048193
+    },
+    {
+      "index": 256,
+      "bound_passed": false,
+      "seconds": 0.1589071630005492
+    },
+    {
+      "index": 257,
+      "bound_passed": false,
+      "seconds": 0.17885542099975282
+    },
+    {
+      "index": 258,
+      "bound_passed": true,
+      "seconds": 0.15752570299810031
+    },
+    {
+      "index": 259,
+      "bound_passed": false,
+      "seconds": 0.1614437820026069
+    },
+    {
+      "index": 260,
+      "bound_passed": false,
+      "seconds": 0.17178317200159654
+    },
+    {
+      "index": 261,
+      "bound_passed": false,
+      "seconds": 0.16920150200166972
+    },
+    {
+      "index": 262,
+      "bound_passed": true,
+      "seconds": 0.17534802100271918
+    },
+    {
+      "index": 263,
+      "bound_passed": true,
+      "seconds": 0.16921865299809724
+    },
+    {
+      "index": 264,
+      "bound_passed": false,
+      "seconds": 0.16770892099884804
+    },
+    {
+      "index": 265,
+      "bound_passed": true,
+      "seconds": 0.1784574409975903
+    },
+    {
+      "index": 266,
+      "bound_passed": true,
+      "seconds": 0.16985376199590974
+    },
+    {
+      "index": 267,
+      "bound_passed": true,
+      "seconds": 0.1706936720001977
+    },
+    {
+      "index": 268,
+      "bound_passed": false,
+      "seconds": 0.1742489009993733
+    },
+    {
+      "index": 269,
+      "bound_passed": true,
+      "seconds": 0.16905171200050972
+    },
+    {
+      "index": 270,
+      "bound_passed": false,
+      "seconds": 0.1605142429980333
+    },
+    {
+      "index": 271,
+      "bound_passed": true,
+      "seconds": 0.16017021199513692
+    },
+    {
+      "index": 272,
+      "bound_passed": true,
+      "seconds": 0.17547997200017562
+    },
+    {
+      "index": 273,
+      "bound_passed": true,
+      "seconds": 0.16551178200461436
+    },
+    {
+      "index": 274,
+      "bound_passed": false,
+      "seconds": 0.1612191729946062
+    },
+    {
+      "index": 275,
+      "bound_passed": true,
+      "seconds": 0.16632641199976206
+    },
+    {
+      "index": 276,
+      "bound_passed": true,
+      "seconds": 0.1869284299973515
+    },
+    {
+      "index": 277,
+      "bound_passed": true,
+      "seconds": 0.16470861300331308
+    },
+    {
+      "index": 278,
+      "bound_passed": true,
+      "seconds": 0.154066283001157
+    },
+    {
+      "index": 279,
+      "bound_passed": true,
+      "seconds": 0.18184417000156827
+    },
+    {
+      "index": 280,
+      "bound_passed": true,
+      "seconds": 0.1558678239962319
+    },
+    {
+      "index": 281,
+      "bound_passed": true,
+      "seconds": 0.15459822399861878
+    },
+    {
+      "index": 282,
+      "bound_passed": false,
+      "seconds": 0.2675030210011755
+    },
+    {
+      "index": 283,
+      "bound_passed": true,
+      "seconds": 0.17384160199435428
+    },
+    {
+      "index": 284,
+      "bound_passed": true,
+      "seconds": 0.1661014819983393
+    },
+    {
+      "index": 285,
+      "bound_passed": true,
+      "seconds": 0.17318947199964896
+    },
+    {
+      "index": 286,
+      "bound_passed": true,
+      "seconds": 0.16393007300212048
+    },
+    {
+      "index": 287,
+      "bound_passed": true,
+      "seconds": 0.1850521000014851
+    },
+    {
+      "index": 288,
+      "bound_passed": true,
+      "seconds": 0.1799346810003044
+    },
+    {
+      "index": 289,
+      "bound_passed": false,
+      "seconds": 0.1623193419945892
+    },
+    {
+      "index": 290,
+      "bound_passed": false,
+      "seconds": 0.16763833299773978
+    },
+    {
+      "index": 291,
+      "bound_passed": true,
+      "seconds": 0.16573186200548662
+    },
+    {
+      "index": 292,
+      "bound_passed": true,
+      "seconds": 0.16340835300070466
+    },
+    {
+      "index": 293,
+      "bound_passed": true,
+      "seconds": 0.1676009420043556
+    },
+    {
+      "index": 294,
+      "bound_passed": true,
+      "seconds": 0.16621925299841678
+    },
+    {
+      "index": 295,
+      "bound_passed": false,
+      "seconds": 0.17234503100189613
+    },
+    {
+      "index": 296,
+      "bound_passed": true,
+      "seconds": 0.15235284300433705
+    },
+    {
+      "index": 297,
+      "bound_passed": true,
+      "seconds": 0.16437598299671663
+    },
+    {
+      "index": 298,
+      "bound_passed": true,
+      "seconds": 0.15985829300188925
+    },
+    {
+      "index": 299,
+      "bound_passed": false,
+      "seconds": 0.1731055119962548
+    },
+    {
+      "index": 300,
+      "bound_passed": false,
+      "seconds": 0.17534770099882735
+    },
+    {
+      "index": 301,
+      "bound_passed": false,
+      "seconds": 0.17017353300616378
+    },
+    {
+      "index": 302,
+      "bound_passed": true,
+      "seconds": 0.17443096199713182
+    },
+    {
+      "index": 303,
+      "bound_passed": false,
+      "seconds": 0.17854119099501986
+    },
+    {
+      "index": 304,
+      "bound_passed": false,
+      "seconds": 0.17363555100018857
+    },
+    {
+      "index": 305,
+      "bound_passed": false,
+      "seconds": 0.15844212299998617
+    },
+    {
+      "index": 306,
+      "bound_passed": true,
+      "seconds": 0.16409241300425492
+    },
+    {
+      "index": 307,
+      "bound_passed": false,
+      "seconds": 0.17590981099783676
+    },
+    {
+      "index": 308,
+      "bound_passed": true,
+      "seconds": 0.17625058200064814
+    },
+    {
+      "index": 309,
+      "bound_passed": false,
+      "seconds": 0.16349040199565934
+    },
+    {
+      "index": 310,
+      "bound_passed": true,
+      "seconds": 0.2574540130008245
+    },
+    {
+      "index": 311,
+      "bound_passed": true,
+      "seconds": 0.15455739400204038
+    },
+    {
+      "index": 312,
+      "bound_passed": true,
+      "seconds": 0.1536212240025634
+    },
+    {
+      "index": 313,
+      "bound_passed": false,
+      "seconds": 0.15760737299569882
+    },
+    {
+      "index": 314,
+      "bound_passed": true,
+      "seconds": 0.16895039199880557
+    },
+    {
+      "index": 315,
+      "bound_passed": true,
+      "seconds": 0.16640972300228896
+    },
+    {
+      "index": 316,
+      "bound_passed": true,
+      "seconds": 0.17112874199665384
+    },
+    {
+      "index": 317,
+      "bound_passed": true,
+      "seconds": 0.16236443199886708
+    },
+    {
+      "index": 318,
+      "bound_passed": false,
+      "seconds": 0.15769435399852227
+    },
+    {
+      "index": 319,
+      "bound_passed": true,
+      "seconds": 0.15436048400442814
+    },
+    {
+      "index": 320,
+      "bound_passed": false,
+      "seconds": 0.17541571099718567
+    },
+    {
+      "index": 321,
+      "bound_passed": false,
+      "seconds": 0.16816222300258232
+    },
+    {
+      "index": 322,
+      "bound_passed": true,
+      "seconds": 0.17164617200614884
+    },
+    {
+      "index": 323,
+      "bound_passed": true,
+      "seconds": 0.1689517220002017
+    },
+    {
+      "index": 324,
+      "bound_passed": false,
+      "seconds": 0.16321800299920142
+    },
+    {
+      "index": 325,
+      "bound_passed": false,
+      "seconds": 0.19346979900001315
+    },
+    {
+      "index": 326,
+      "bound_passed": false,
+      "seconds": 0.1732343729963759
+    },
+    {
+      "index": 327,
+      "bound_passed": true,
+      "seconds": 0.15717628299898934
+    },
+    {
+      "index": 328,
+      "bound_passed": true,
+      "seconds": 0.1803444910037797
+    },
+    {
+      "index": 329,
+      "bound_passed": true,
+      "seconds": 0.17509716199856484
+    },
+    {
+      "index": 330,
+      "bound_passed": true,
+      "seconds": 0.17848916199727682
+    },
+    {
+      "index": 331,
+      "bound_passed": false,
+      "seconds": 0.16767899200203829
+    },
+    {
+      "index": 332,
+      "bound_passed": true,
+      "seconds": 0.1821895199973369
+    },
+    {
+      "index": 333,
+      "bound_passed": false,
+      "seconds": 0.17383724200044526
+    },
+    {
+      "index": 334,
+      "bound_passed": true,
+      "seconds": 0.17046532300446415
+    },
+    {
+      "index": 335,
+      "bound_passed": true,
+      "seconds": 0.17058711199933896
+    },
+    {
+      "index": 336,
+      "bound_passed": true,
+      "seconds": 0.16898789200058673
+    },
+    {
+      "index": 337,
+      "bound_passed": true,
+      "seconds": 0.2694814620044781
+    },
+    {
+      "index": 338,
+      "bound_passed": false,
+      "seconds": 0.17442508199746953
+    },
+    {
+      "index": 339,
+      "bound_passed": true,
+      "seconds": 0.17210577099467628
+    },
+    {
+      "index": 340,
+      "bound_passed": false,
+      "seconds": 0.1705535119981505
+    },
+    {
+      "index": 341,
+      "bound_passed": false,
+      "seconds": 0.18032358200434828
+    },
+    {
+      "index": 342,
+      "bound_passed": true,
+      "seconds": 0.17668619100004435
+    },
+    {
+      "index": 343,
+      "bound_passed": true,
+      "seconds": 0.16069929399964167
+    },
+    {
+      "index": 344,
+      "bound_passed": false,
+      "seconds": 0.1807708710039151
+    },
+    {
+      "index": 345,
+      "bound_passed": true,
+      "seconds": 0.1747235919974628
+    },
+    {
+      "index": 346,
+      "bound_passed": false,
+      "seconds": 0.1774639009963721
+    },
+    {
+      "index": 347,
+      "bound_passed": false,
+      "seconds": 0.16323110400117002
+    },
+    {
+      "index": 348,
+      "bound_passed": true,
+      "seconds": 0.18533105999813415
+    },
+    {
+      "index": 349,
+      "bound_passed": false,
+      "seconds": 0.1757961420007632
+    },
+    {
+      "index": 350,
+      "bound_passed": true,
+      "seconds": 0.17237479199684458
+    },
+    {
+      "index": 351,
+      "bound_passed": true,
+      "seconds": 0.16995291199418716
+    },
+    {
+      "index": 352,
+      "bound_passed": false,
+      "seconds": 0.1609711530036293
+    },
+    {
+      "index": 353,
+      "bound_passed": true,
+      "seconds": 0.1669880129993544
+    },
+    {
+      "index": 354,
+      "bound_passed": true,
+      "seconds": 0.1795810010007699
+    },
+    {
+      "index": 355,
+      "bound_passed": true,
+      "seconds": 0.17283412200049497
+    },
+    {
+      "index": 356,
+      "bound_passed": true,
+      "seconds": 0.1648821639973903
+    },
+    {
+      "index": 357,
+      "bound_passed": true,
+      "seconds": 0.18429237000236753
+    },
+    {
+      "index": 358,
+      "bound_passed": false,
+      "seconds": 0.17878514200128848
+    },
+    {
+      "index": 359,
+      "bound_passed": false,
+      "seconds": 0.1727795819970197
+    },
+    {
+      "index": 360,
+      "bound_passed": true,
+      "seconds": 0.163192412997887
+    },
+    {
+      "index": 361,
+      "bound_passed": true,
+      "seconds": 0.16478317300061462
+    },
+    {
+      "index": 362,
+      "bound_passed": false,
+      "seconds": 0.16075689299759688
+    },
+    {
+      "index": 363,
+      "bound_passed": false,
+      "seconds": 0.1737343620043248
+    },
+    {
+      "index": 364,
+      "bound_passed": true,
+      "seconds": 0.2495161940023536
+    },
+    {
+      "index": 365,
+      "bound_passed": true,
+      "seconds": 0.16404331300145714
+    },
+    {
+      "index": 366,
+      "bound_passed": false,
+      "seconds": 0.17643309199775103
+    },
+    {
+      "index": 367,
+      "bound_passed": true,
+      "seconds": 0.1636332330017467
+    },
+    {
+      "index": 368,
+      "bound_passed": true,
+      "seconds": 0.17540703299891902
+    },
+    {
+      "index": 369,
+      "bound_passed": true,
+      "seconds": 0.1686543320029159
+    },
+    {
+      "index": 370,
+      "bound_passed": true,
+      "seconds": 0.17221598100150004
+    },
+    {
+      "index": 371,
+      "bound_passed": false,
+      "seconds": 0.1640178739980911
+    },
+    {
+      "index": 372,
+      "bound_passed": false,
+      "seconds": 0.1614297629930661
+    },
+    {
+      "index": 373,
+      "bound_passed": true,
+      "seconds": 0.17321954199724132
+    },
+    {
+      "index": 374,
+      "bound_passed": true,
+      "seconds": 0.17842593200475676
+    },
+    {
+      "index": 375,
+      "bound_passed": true,
+      "seconds": 0.16924522200133651
+    },
+    {
+      "index": 376,
+      "bound_passed": false,
+      "seconds": 0.17129680299694883
+    },
+    {
+      "index": 377,
+      "bound_passed": true,
+      "seconds": 0.17835906200343743
+    },
+    {
+      "index": 378,
+      "bound_passed": true,
+      "seconds": 0.18016842100041686
+    },
+    {
+      "index": 379,
+      "bound_passed": true,
+      "seconds": 0.16610916299396195
+    },
+    {
+      "index": 380,
+      "bound_passed": false,
+      "seconds": 0.1689896530006081
+    },
+    {
+      "index": 381,
+      "bound_passed": false,
+      "seconds": 0.16926620200683828
+    },
+    {
+      "index": 382,
+      "bound_passed": false,
+      "seconds": 0.16319129299517954
+    },
+    {
+      "index": 383,
+      "bound_passed": true,
+      "seconds": 0.17674748200079193
+    },
+    {
+      "index": 384,
+      "bound_passed": true,
+      "seconds": 0.16401691300416132
+    },
+    {
+      "index": 385,
+      "bound_passed": true,
+      "seconds": 0.17830027200398035
+    },
+    {
+      "index": 386,
+      "bound_passed": false,
+      "seconds": 0.16958426299970597
+    },
+    {
+      "index": 387,
+      "bound_passed": true,
+      "seconds": 0.17320150200248463
+    },
+    {
+      "index": 388,
+      "bound_passed": true,
+      "seconds": 0.16657350299647078
+    },
+    {
+      "index": 389,
+      "bound_passed": false,
+      "seconds": 0.17265795200364664
+    },
+    {
+      "index": 390,
+      "bound_passed": true,
+      "seconds": 0.16392331299721263
+    },
+    {
+      "index": 391,
+      "bound_passed": true,
+      "seconds": 0.17414171300333692
+    },
+    {
+      "index": 392,
+      "bound_passed": true,
+      "seconds": 0.28286638099962147
+    },
+    {
+      "index": 393,
+      "bound_passed": true,
+      "seconds": 0.17576198100141482
+    },
+    {
+      "index": 394,
+      "bound_passed": true,
+      "seconds": 0.18134108200320043
+    },
+    {
+      "index": 395,
+      "bound_passed": true,
+      "seconds": 0.16700228300032904
+    },
+    {
+      "index": 396,
+      "bound_passed": true,
+      "seconds": 0.16867134200583678
+    },
+    {
+      "index": 397,
+      "bound_passed": true,
+      "seconds": 0.1744512229997781
+    },
+    {
+      "index": 398,
+      "bound_passed": true,
+      "seconds": 0.1741046320021269
+    },
+    {
+      "index": 399,
+      "bound_passed": true,
+      "seconds": 0.17057279199798359
+    },
+    {
+      "index": 400,
+      "bound_passed": true,
+      "seconds": 0.15828790399973514
+    },
+    {
+      "index": 401,
+      "bound_passed": false,
+      "seconds": 0.1825967810000293
+    },
+    {
+      "index": 402,
+      "bound_passed": true,
+      "seconds": 0.17423624300135998
+    },
+    {
+      "index": 403,
+      "bound_passed": false,
+      "seconds": 0.1804903920055949
+    },
+    {
+      "index": 404,
+      "bound_passed": true,
+      "seconds": 0.1638583120002295
+    },
+    {
+      "index": 405,
+      "bound_passed": false,
+      "seconds": 0.161078783996345
+    },
+    {
+      "index": 406,
+      "bound_passed": false,
+      "seconds": 0.15963257400289876
+    },
+    {
+      "index": 407,
+      "bound_passed": true,
+      "seconds": 0.15001083400420612
+    },
+    {
+      "index": 408,
+      "bound_passed": true,
+      "seconds": 0.1551353749964619
+    },
+    {
+      "index": 409,
+      "bound_passed": true,
+      "seconds": 0.1676528420066461
+    },
+    {
+      "index": 410,
+      "bound_passed": true,
+      "seconds": 0.1770620820025215
+    },
+    {
+      "index": 411,
+      "bound_passed": true,
+      "seconds": 0.17030159299611114
+    },
+    {
+      "index": 412,
+      "bound_passed": false,
+      "seconds": 0.1664093929939554
+    },
+    {
+      "index": 413,
+      "bound_passed": true,
+      "seconds": 0.16422803400200792
+    },
+    {
+      "index": 414,
+      "bound_passed": true,
+      "seconds": 0.16846879300283035
+    },
+    {
+      "index": 415,
+      "bound_passed": true,
+      "seconds": 0.17389303100208053
+    },
+    {
+      "index": 416,
+      "bound_passed": true,
+      "seconds": 0.17744311299611581
+    },
+    {
+      "index": 417,
+      "bound_passed": true,
+      "seconds": 0.17261186199903022
+    },
+    {
+      "index": 418,
+      "bound_passed": true,
+      "seconds": 0.1656121929991059
+    },
+    {
+      "index": 419,
+      "bound_passed": true,
+      "seconds": 0.2616571539983852
+    },
+    {
+      "index": 420,
+      "bound_passed": false,
+      "seconds": 0.16763869299757062
+    },
+    {
+      "index": 421,
+      "bound_passed": true,
+      "seconds": 0.15461061499809148
+    },
+    {
+      "index": 422,
+      "bound_passed": true,
+      "seconds": 0.16562240200437373
+    },
+    {
+      "index": 423,
+      "bound_passed": true,
+      "seconds": 0.17018228300003102
+    },
+    {
+      "index": 424,
+      "bound_passed": true,
+      "seconds": 0.15123838400177192
+    },
+    {
+      "index": 425,
+      "bound_passed": true,
+      "seconds": 0.15827054499823134
+    },
+    {
+      "index": 426,
+      "bound_passed": true,
+      "seconds": 0.1635830739978701
+    },
+    {
+      "index": 427,
+      "bound_passed": true,
+      "seconds": 0.1751018409995595
+    },
+    {
+      "index": 428,
+      "bound_passed": true,
+      "seconds": 0.16702873400208773
+    },
+    {
+      "index": 429,
+      "bound_passed": false,
+      "seconds": 0.17125645199848805
+    },
+    {
+      "index": 430,
+      "bound_passed": true,
+      "seconds": 0.1790807119978126
+    },
+    {
+      "index": 431,
+      "bound_passed": false,
+      "seconds": 0.17713956299849087
+    },
+    {
+      "index": 432,
+      "bound_passed": false,
+      "seconds": 0.19911256899649743
+    },
+    {
+      "index": 433,
+      "bound_passed": false,
+      "seconds": 0.16645464299654122
+    },
+    {
+      "index": 434,
+      "bound_passed": true,
+      "seconds": 0.16490202300337842
+    },
+    {
+      "index": 435,
+      "bound_passed": false,
+      "seconds": 0.17043001300044125
+    },
+    {
+      "index": 436,
+      "bound_passed": true,
+      "seconds": 0.17603679299645592
+    },
+    {
+      "index": 437,
+      "bound_passed": true,
+      "seconds": 0.16003843300131848
+    },
+    {
+      "index": 438,
+      "bound_passed": true,
+      "seconds": 0.1643509939967771
+    },
+    {
+      "index": 439,
+      "bound_passed": true,
+      "seconds": 0.1662421929941047
+    },
+    {
+      "index": 440,
+      "bound_passed": true,
+      "seconds": 0.1606485430020257
+    },
+    {
+      "index": 441,
+      "bound_passed": true,
+      "seconds": 0.15471612499823095
+    },
+    {
+      "index": 442,
+      "bound_passed": true,
+      "seconds": 0.15706164500443265
+    },
+    {
+      "index": 443,
+      "bound_passed": false,
+      "seconds": 0.17142492199491244
+    },
+    {
+      "index": 444,
+      "bound_passed": false,
+      "seconds": 0.15694021400122438
+    },
+    {
+      "index": 445,
+      "bound_passed": false,
+      "seconds": 0.16047422499832464
+    },
+    {
+      "index": 446,
+      "bound_passed": true,
+      "seconds": 0.256531734004966
+    },
+    {
+      "index": 447,
+      "bound_passed": true,
+      "seconds": 0.17030020299716853
+    },
+    {
+      "index": 448,
+      "bound_passed": false,
+      "seconds": 0.17162937299872283
+    },
+    {
+      "index": 449,
+      "bound_passed": false,
+      "seconds": 0.17196210200199857
+    },
+    {
+      "index": 450,
+      "bound_passed": false,
+      "seconds": 0.16270586299651768
+    },
+    {
+      "index": 451,
+      "bound_passed": true,
+      "seconds": 0.16905661299824715
+    },
+    {
+      "index": 452,
+      "bound_passed": false,
+      "seconds": 0.17010402400046587
+    },
+    {
+      "index": 453,
+      "bound_passed": false,
+      "seconds": 0.1739426319982158
+    },
+    {
+      "index": 454,
+      "bound_passed": true,
+      "seconds": 0.18760278099944117
+    },
+    {
+      "index": 455,
+      "bound_passed": true,
+      "seconds": 0.18646192100277403
+    },
+    {
+      "index": 456,
+      "bound_passed": false,
+      "seconds": 0.18967430100019556
+    },
+    {
+      "index": 457,
+      "bound_passed": false,
+      "seconds": 0.17257912299828604
+    },
+    {
+      "index": 458,
+      "bound_passed": false,
+      "seconds": 0.19400910100375768
+    },
+    {
+      "index": 459,
+      "bound_passed": true,
+      "seconds": 0.15502499399735825
+    },
+    {
+      "index": 460,
+      "bound_passed": false,
+      "seconds": 0.16198129399708705
+    },
+    {
+      "index": 461,
+      "bound_passed": false,
+      "seconds": 0.1565750849986216
+    },
+    {
+      "index": 462,
+      "bound_passed": true,
+      "seconds": 0.1691735130007146
+    },
+    {
+      "index": 463,
+      "bound_passed": true,
+      "seconds": 0.17706524200184504
+    },
+    {
+      "index": 464,
+      "bound_passed": false,
+      "seconds": 0.17212645299878204
+    },
+    {
+      "index": 465,
+      "bound_passed": true,
+      "seconds": 0.16842754199751653
+    },
+    {
+      "index": 466,
+      "bound_passed": true,
+      "seconds": 0.1702729230019031
+    },
+    {
+      "index": 467,
+      "bound_passed": false,
+      "seconds": 0.17923872300161747
+    },
+    {
+      "index": 468,
+      "bound_passed": false,
+      "seconds": 0.17173639300017385
+    },
+    {
+      "index": 469,
+      "bound_passed": true,
+      "seconds": 0.16254117299831705
+    },
+    {
+      "index": 470,
+      "bound_passed": true,
+      "seconds": 0.17598869199719047
+    },
+    {
+      "index": 471,
+      "bound_passed": true,
+      "seconds": 0.1649064039957011
+    },
+    {
+      "index": 472,
+      "bound_passed": true,
+      "seconds": 0.16450655399967218
+    },
+    {
+      "index": 473,
+      "bound_passed": true,
+      "seconds": 0.18351722099760082
+    },
+    {
+      "index": 474,
+      "bound_passed": true,
+      "seconds": 0.26358582499960903
+    },
+    {
+      "index": 475,
+      "bound_passed": true,
+      "seconds": 0.1715821620018687
+    },
+    {
+      "index": 476,
+      "bound_passed": true,
+      "seconds": 0.17275499300012598
+    },
+    {
+      "index": 477,
+      "bound_passed": true,
+      "seconds": 0.16428708400053438
+    },
+    {
+      "index": 478,
+      "bound_passed": false,
+      "seconds": 0.16314247399714077
+    },
+    {
+      "index": 479,
+      "bound_passed": false,
+      "seconds": 0.16548903400689596
+    },
+    {
+      "index": 480,
+      "bound_passed": true,
+      "seconds": 0.17003165299684042
+    },
+    {
+      "index": 481,
+      "bound_passed": true,
+      "seconds": 0.16326236400345806
+    },
+    {
+      "index": 482,
+      "bound_passed": true,
+      "seconds": 0.17769855199730955
+    },
+    {
+      "index": 483,
+      "bound_passed": false,
+      "seconds": 0.16227712399995653
+    },
+    {
+      "index": 484,
+      "bound_passed": true,
+      "seconds": 0.1715139929947327
+    },
+    {
+      "index": 485,
+      "bound_passed": false,
+      "seconds": 0.15848417300003348
+    },
+    {
+      "index": 486,
+      "bound_passed": false,
+      "seconds": 0.1669011030026013
+    },
+    {
+      "index": 487,
+      "bound_passed": false,
+      "seconds": 0.16261711399420165
+    },
+    {
+      "index": 488,
+      "bound_passed": false,
+      "seconds": 0.16718020400003297
+    },
+    {
+      "index": 489,
+      "bound_passed": true,
+      "seconds": 0.1791956619999837
+    },
+    {
+      "index": 490,
+      "bound_passed": false,
+      "seconds": 0.16132050400483422
+    },
+    {
+      "index": 491,
+      "bound_passed": true,
+      "seconds": 0.1873521419984172
+    },
+    {
+      "index": 492,
+      "bound_passed": true,
+      "seconds": 0.16632269399997313
+    },
+    {
+      "index": 493,
+      "bound_passed": true,
+      "seconds": 0.17176614300115034
+    },
+    {
+      "index": 494,
+      "bound_passed": true,
+      "seconds": 0.1690083430003142
+    },
+    {
+      "index": 495,
+      "bound_passed": false,
+      "seconds": 0.17315643199981423
+    },
+    {
+      "index": 496,
+      "bound_passed": true,
+      "seconds": 0.1666468339972198
+    },
+    {
+      "index": 497,
+      "bound_passed": false,
+      "seconds": 0.16999058300280012
+    },
+    {
+      "index": 498,
+      "bound_passed": false,
+      "seconds": 0.17149739299929934
+    },
+    {
+      "index": 499,
+      "bound_passed": false,
+      "seconds": 0.1793812629985041
+    },
+    {
+      "index": 500,
+      "bound_passed": true,
+      "seconds": 0.16163150400097948
+    },
+    {
+      "index": 501,
+      "bound_passed": true,
+      "seconds": 0.2627709730004426
+    },
+    {
+      "index": 502,
+      "bound_passed": false,
+      "seconds": 0.17456832400057465
+    },
+    {
+      "index": 503,
+      "bound_passed": true,
+      "seconds": 0.16435977399669355
+    },
+    {
+      "index": 504,
+      "bound_passed": true,
+      "seconds": 0.18198680099885678
+    },
+    {
+      "index": 505,
+      "bound_passed": true,
+      "seconds": 0.164342513999145
+    },
+    {
+      "index": 506,
+      "bound_passed": true,
+      "seconds": 0.17807160200027283
+    },
+    {
+      "index": 507,
+      "bound_passed": false,
+      "seconds": 0.16214056400349364
+    },
+    {
+      "index": 508,
+      "bound_passed": false,
+      "seconds": 0.16639145399676636
+    },
+    {
+      "index": 509,
+      "bound_passed": true,
+      "seconds": 0.1675214839997352
+    },
+    {
+      "index": 510,
+      "bound_passed": true,
+      "seconds": 0.1672718440022436
+    },
+    {
+      "index": 511,
+      "bound_passed": false,
+      "seconds": 0.1757341019983869
+    },
+    {
+      "index": 512,
+      "bound_passed": true,
+      "seconds": 0.16870430400012992
+    },
+    {
+      "index": 513,
+      "bound_passed": true,
+      "seconds": 0.16238513399730437
+    },
+    {
+      "index": 514,
+      "bound_passed": false,
+      "seconds": 0.1750809620061773
+    },
+    {
+      "index": 515,
+      "bound_passed": false,
+      "seconds": 0.1772858630065457
+    },
+    {
+      "index": 516,
+      "bound_passed": false,
+      "seconds": 0.17459707299713045
+    },
+    {
+      "index": 517,
+      "bound_passed": true,
+      "seconds": 0.17273712300084298
+    },
+    {
+      "index": 518,
+      "bound_passed": true,
+      "seconds": 0.1773601620006957
+    },
+    {
+      "index": 519,
+      "bound_passed": true,
+      "seconds": 0.1726270340004703
+    },
+    {
+      "index": 520,
+      "bound_passed": false,
+      "seconds": 0.19041016999835847
+    },
+    {
+      "index": 521,
+      "bound_passed": true,
+      "seconds": 0.17633270399528556
+    },
+    {
+      "index": 522,
+      "bound_passed": true,
+      "seconds": 0.1767141320015071
+    },
+    {
+      "index": 523,
+      "bound_passed": false,
+      "seconds": 0.1724306229953072
+    },
+    {
+      "index": 524,
+      "bound_passed": false,
+      "seconds": 0.16584700399835128
+    },
+    {
+      "index": 525,
+      "bound_passed": true,
+      "seconds": 0.15608467400306836
+    },
+    {
+      "index": 526,
+      "bound_passed": true,
+      "seconds": 0.15758170500339475
+    },
+    {
+      "index": 527,
+      "bound_passed": false,
+      "seconds": 0.17147207399830222
+    },
+    {
+      "index": 528,
+      "bound_passed": false,
+      "seconds": 0.27282606300286716
+    },
+    {
+      "index": 529,
+      "bound_passed": true,
+      "seconds": 0.18437838200043188
+    },
+    {
+      "index": 530,
+      "bound_passed": false,
+      "seconds": 0.1730816230046912
+    },
+    {
+      "index": 531,
+      "bound_passed": false,
+      "seconds": 0.1709898230037652
+    },
+    {
+      "index": 532,
+      "bound_passed": false,
+      "seconds": 0.16662345399527112
+    },
+    {
+      "index": 533,
+      "bound_passed": true,
+      "seconds": 0.1692783340040478
+    },
+    {
+      "index": 534,
+      "bound_passed": true,
+      "seconds": 0.1719365030003246
+    },
+    {
+      "index": 535,
+      "bound_passed": true,
+      "seconds": 0.1657303839965607
+    },
+    {
+      "index": 536,
+      "bound_passed": false,
+      "seconds": 0.18345928200142225
+    },
+    {
+      "index": 537,
+      "bound_passed": true,
+      "seconds": 0.18861432100675302
+    },
+    {
+      "index": 538,
+      "bound_passed": false,
+      "seconds": 0.1895660419977503
+    },
+    {
+      "index": 539,
+      "bound_passed": true,
+      "seconds": 0.1688734729978023
+    },
+    {
+      "index": 540,
+      "bound_passed": true,
+      "seconds": 0.17417876399849774
+    },
+    {
+      "index": 541,
+      "bound_passed": true,
+      "seconds": 0.1672675630034064
+    },
+    {
+      "index": 542,
+      "bound_passed": false,
+      "seconds": 0.18513383300160058
+    },
+    {
+      "index": 543,
+      "bound_passed": false,
+      "seconds": 0.17841244200099027
+    },
+    {
+      "index": 544,
+      "bound_passed": true,
+      "seconds": 0.17187711400038097
+    },
+    {
+      "index": 545,
+      "bound_passed": true,
+      "seconds": 0.15909069400368026
+    },
+    {
+      "index": 546,
+      "bound_passed": true,
+      "seconds": 0.16361669400066603
+    },
+    {
+      "index": 547,
+      "bound_passed": true,
+      "seconds": 0.17129446300532436
+    },
+    {
+      "index": 548,
+      "bound_passed": false,
+      "seconds": 0.1745127840040368
+    },
+    {
+      "index": 549,
+      "bound_passed": true,
+      "seconds": 0.1607534740032861
+    },
+    {
+      "index": 550,
+      "bound_passed": false,
+      "seconds": 0.18008521199953975
+    },
+    {
+      "index": 551,
+      "bound_passed": false,
+      "seconds": 0.17660138299834216
+    },
+    {
+      "index": 552,
+      "bound_passed": false,
+      "seconds": 0.16567933400074253
+    },
+    {
+      "index": 553,
+      "bound_passed": false,
+      "seconds": 0.17307819399866275
+    },
+    {
+      "index": 554,
+      "bound_passed": true,
+      "seconds": 0.17275488200539257
+    },
+    {
+      "index": 555,
+      "bound_passed": true,
+      "seconds": 0.1718917140024132
+    },
+    {
+      "index": 556,
+      "bound_passed": true,
+      "seconds": 0.27989345300011337
+    },
+    {
+      "index": 557,
+      "bound_passed": true,
+      "seconds": 0.17840880299627315
+    },
+    {
+      "index": 558,
+      "bound_passed": true,
+      "seconds": 0.17530190200341167
+    },
+    {
+      "index": 559,
+      "bound_passed": false,
+      "seconds": 0.1614067350019468
+    },
+    {
+      "index": 560,
+      "bound_passed": true,
+      "seconds": 0.17824610300158383
+    },
+    {
+      "index": 561,
+      "bound_passed": false,
+      "seconds": 0.17181562399491668
+    },
+    {
+      "index": 562,
+      "bound_passed": false,
+      "seconds": 0.17534442200121703
+    },
+    {
+      "index": 563,
+      "bound_passed": true,
+      "seconds": 0.17736180299834814
+    },
+    {
+      "index": 564,
+      "bound_passed": true,
+      "seconds": 0.1767455430017435
+    },
+    {
+      "index": 565,
+      "bound_passed": false,
+      "seconds": 0.17373223400500137
+    },
+    {
+      "index": 566,
+      "bound_passed": false,
+      "seconds": 0.18343777200061595
+    },
+    {
+      "index": 567,
+      "bound_passed": false,
+      "seconds": 0.17500680300145177
+    },
+    {
+      "index": 568,
+      "bound_passed": true,
+      "seconds": 0.17537057300069137
+    },
+    {
+      "index": 569,
+      "bound_passed": false,
+      "seconds": 0.1690497929957928
+    },
+    {
+      "index": 570,
+      "bound_passed": true,
+      "seconds": 0.1711790139961522
+    },
+    {
+      "index": 571,
+      "bound_passed": false,
+      "seconds": 0.16435839400219265
+    },
+    {
+      "index": 572,
+      "bound_passed": false,
+      "seconds": 0.17837116299779154
+    },
+    {
+      "index": 573,
+      "bound_passed": true,
+      "seconds": 0.16784648400061997
+    },
+    {
+      "index": 574,
+      "bound_passed": true,
+      "seconds": 0.17378147400449961
+    },
+    {
+      "index": 575,
+      "bound_passed": true,
+      "seconds": 0.17098950299987337
+    },
+    {
+      "index": 576,
+      "bound_passed": true,
+      "seconds": 0.16972310400160495
+    },
+    {
+      "index": 577,
+      "bound_passed": true,
+      "seconds": 0.17637872199702542
+    },
+    {
+      "index": 578,
+      "bound_passed": false,
+      "seconds": 0.17485479400056647
+    },
+    {
+      "index": 579,
+      "bound_passed": true,
+      "seconds": 0.1775558929948602
+    },
+    {
+      "index": 580,
+      "bound_passed": true,
+      "seconds": 0.18212905199470697
+    },
+    {
+      "index": 581,
+      "bound_passed": true,
+      "seconds": 0.1718097740013036
+    },
+    {
+      "index": 582,
+      "bound_passed": false,
+      "seconds": 0.18833998199988855
+    },
+    {
+      "index": 583,
+      "bound_passed": true,
+      "seconds": 0.28350781300105155
+    },
+    {
+      "index": 584,
+      "bound_passed": true,
+      "seconds": 0.17585699199844385
+    },
+    {
+      "index": 585,
+      "bound_passed": true,
+      "seconds": 0.18131796299712732
+    },
+    {
+      "index": 586,
+      "bound_passed": true,
+      "seconds": 0.1637172249975265
+    },
+    {
+      "index": 587,
+      "bound_passed": true,
+      "seconds": 0.17970217199763283
+    },
+    {
+      "index": 588,
+      "bound_passed": true,
+      "seconds": 0.16354105500067817
+    },
+    {
+      "index": 589,
+      "bound_passed": true,
+      "seconds": 0.17693993299326394
+    },
+    {
+      "index": 590,
+      "bound_passed": true,
+      "seconds": 0.1667090940027265
+    },
+    {
+      "index": 591,
+      "bound_passed": false,
+      "seconds": 0.16960030399786774
+    },
+    {
+      "index": 592,
+      "bound_passed": true,
+      "seconds": 0.15383349499461474
+    },
+    {
+      "index": 593,
+      "bound_passed": true,
+      "seconds": 0.17494167399854632
+    },
+    {
+      "index": 594,
+      "bound_passed": true,
+      "seconds": 0.17669582199596334
+    },
+    {
+      "index": 595,
+      "bound_passed": false,
+      "seconds": 0.17148416399868438
+    },
+    {
+      "index": 596,
+      "bound_passed": false,
+      "seconds": 0.1735178739982075
+    },
+    {
+      "index": 597,
+      "bound_passed": false,
+      "seconds": 0.1584596840039012
+    },
+    {
+      "index": 598,
+      "bound_passed": true,
+      "seconds": 0.17490990400256123
+    },
+    {
+      "index": 599,
+      "bound_passed": true,
+      "seconds": 0.1696676929932437
+    },
+    {
+      "index": 600,
+      "bound_passed": true,
+      "seconds": 0.17651836299774004
+    },
+    {
+      "index": 601,
+      "bound_passed": false,
+      "seconds": 0.18084482300037052
+    },
+    {
+      "index": 602,
+      "bound_passed": true,
+      "seconds": 0.18057758299983107
+    },
+    {
+      "index": 603,
+      "bound_passed": false,
+      "seconds": 0.16993709400412627
+    },
+    {
+      "index": 604,
+      "bound_passed": true,
+      "seconds": 0.17268837300071027
+    },
+    {
+      "index": 605,
+      "bound_passed": false,
+      "seconds": 0.16934904499794357
+    },
+    {
+      "index": 606,
+      "bound_passed": false,
+      "seconds": 0.17819652299658628
+    },
+    {
+      "index": 607,
+      "bound_passed": true,
+      "seconds": 0.17005328300001565
+    },
+    {
+      "index": 608,
+      "bound_passed": false,
+      "seconds": 0.16036376500414917
+    },
+    {
+      "index": 609,
+      "bound_passed": true,
+      "seconds": 0.16349150400492363
+    },
+    {
+      "index": 610,
+      "bound_passed": false,
+      "seconds": 0.2751361140035442
+    },
+    {
+      "index": 611,
+      "bound_passed": true,
+      "seconds": 0.15254552599799354
+    },
+    {
+      "index": 612,
+      "bound_passed": false,
+      "seconds": 0.1772604229990975
+    },
+    {
+      "index": 613,
+      "bound_passed": false,
+      "seconds": 0.17537670300225727
+    },
+    {
+      "index": 614,
+      "bound_passed": false,
+      "seconds": 0.17595789399638306
+    },
+    {
+      "index": 615,
+      "bound_passed": true,
+      "seconds": 0.1666233639989514
+    },
+    {
+      "index": 616,
+      "bound_passed": true,
+      "seconds": 0.17549259399675066
+    },
+    {
+      "index": 617,
+      "bound_passed": false,
+      "seconds": 0.18462460199953057
+    },
+    {
+      "index": 618,
+      "bound_passed": true,
+      "seconds": 0.17383995300042443
+    },
+    {
+      "index": 619,
+      "bound_passed": false,
+      "seconds": 0.17040909400384407
+    },
+    {
+      "index": 620,
+      "bound_passed": true,
+      "seconds": 0.15842902599979425
+    },
+    {
+      "index": 621,
+      "bound_passed": true,
+      "seconds": 0.1815754229974118
+    },
+    {
+      "index": 622,
+      "bound_passed": true,
+      "seconds": 0.16697554300480988
+    },
+    {
+      "index": 623,
+      "bound_passed": true,
+      "seconds": 0.17223889399610925
+    },
+    {
+      "index": 624,
+      "bound_passed": false,
+      "seconds": 0.16515862500091316
+    },
+    {
+      "index": 625,
+      "bound_passed": true,
+      "seconds": 0.16627384300227277
+    },
+    {
+      "index": 626,
+      "bound_passed": true,
+      "seconds": 0.17736176399921533
+    },
+    {
+      "index": 627,
+      "bound_passed": false,
+      "seconds": 0.1723332039982779
+    },
+    {
+      "index": 628,
+      "bound_passed": false,
+      "seconds": 0.17805264300113777
+    },
+    {
+      "index": 629,
+      "bound_passed": false,
+      "seconds": 0.1773531830040156
+    },
+    {
+      "index": 630,
+      "bound_passed": false,
+      "seconds": 0.1724835740023991
+    },
+    {
+      "index": 631,
+      "bound_passed": true,
+      "seconds": 0.18702143200061982
+    },
+    {
+      "index": 632,
+      "bound_passed": true,
+      "seconds": 0.17250809400138678
+    },
+    {
+      "index": 633,
+      "bound_passed": true,
+      "seconds": 0.18249357300373958
+    },
+    {
+      "index": 634,
+      "bound_passed": true,
+      "seconds": 0.1689892940048594
+    },
+    {
+      "index": 635,
+      "bound_passed": false,
+      "seconds": 0.1629024540015962
+    },
+    {
+      "index": 636,
+      "bound_passed": true,
+      "seconds": 0.17319981399487006
+    },
+    {
+      "index": 637,
+      "bound_passed": false,
+      "seconds": 0.17794517299626023
+    },
+    {
+      "index": 638,
+      "bound_passed": false,
+      "seconds": 0.2724922749985126
+    },
+    {
+      "index": 639,
+      "bound_passed": true,
+      "seconds": 0.1760144330037292
+    },
+    {
+      "index": 640,
+      "bound_passed": true,
+      "seconds": 0.1767653139977483
+    },
+    {
+      "index": 641,
+      "bound_passed": true,
+      "seconds": 0.17323677300009876
+    },
+    {
+      "index": 642,
+      "bound_passed": false,
+      "seconds": 0.16573850500572007
+    },
+    {
+      "index": 643,
+      "bound_passed": true,
+      "seconds": 0.1789053230022546
+    },
+    {
+      "index": 644,
+      "bound_passed": true,
+      "seconds": 0.16998080399935134
+    },
+    {
+      "index": 645,
+      "bound_passed": false,
+      "seconds": 0.17000020499835955
+    },
+    {
+      "index": 646,
+      "bound_passed": false,
+      "seconds": 0.1757335630027228
+    },
+    {
+      "index": 647,
+      "bound_passed": true,
+      "seconds": 0.18092162299581105
+    },
+    {
+      "index": 648,
+      "bound_passed": true,
+      "seconds": 0.16873316400597105
+    },
+    {
+      "index": 649,
+      "bound_passed": true,
+      "seconds": 0.18222286299715051
+    },
+    {
+      "index": 650,
+      "bound_passed": true,
+      "seconds": 0.1739409839938162
+    },
+    {
+      "index": 651,
+      "bound_passed": true,
+      "seconds": 0.17367572399962228
+    },
+    {
+      "index": 652,
+      "bound_passed": true,
+      "seconds": 0.1824010430063936
+    },
+    {
+      "index": 653,
+      "bound_passed": false,
+      "seconds": 0.1744804030022351
+    },
+    {
+      "index": 654,
+      "bound_passed": false,
+      "seconds": 0.1717448340059491
+    },
+    {
+      "index": 655,
+      "bound_passed": false,
+      "seconds": 0.18857260199729353
+    },
+    {
+      "index": 656,
+      "bound_passed": true,
+      "seconds": 0.1729655939998338
+    },
+    {
+      "index": 657,
+      "bound_passed": true,
+      "seconds": 0.17549951399996644
+    },
+    {
+      "index": 658,
+      "bound_passed": false,
+      "seconds": 0.17478872300125659
+    },
+    {
+      "index": 659,
+      "bound_passed": false,
+      "seconds": 0.17831539399776375
+    },
+    {
+      "index": 660,
+      "bound_passed": true,
+      "seconds": 0.18122281300020404
+    },
+    {
+      "index": 661,
+      "bound_passed": false,
+      "seconds": 0.17474998399848118
+    },
+    {
+      "index": 662,
+      "bound_passed": true,
+      "seconds": 0.17364035400532885
+    },
+    {
+      "index": 663,
+      "bound_passed": true,
+      "seconds": 0.17222113400202943
+    },
+    {
+      "index": 664,
+      "bound_passed": true,
+      "seconds": 0.1738003540012869
+    },
+    {
+      "index": 665,
+      "bound_passed": true,
+      "seconds": 0.2437796160011203
+    },
+    {
+      "index": 666,
+      "bound_passed": false,
+      "seconds": 0.16854064500512322
+    },
+    {
+      "index": 667,
+      "bound_passed": false,
+      "seconds": 0.1719682440016186
+    },
+    {
+      "index": 668,
+      "bound_passed": false,
+      "seconds": 0.16856423400167841
+    },
+    {
+      "index": 669,
+      "bound_passed": false,
+      "seconds": 0.16768158400373068
+    },
+    {
+      "index": 670,
+      "bound_passed": true,
+      "seconds": 0.1613295559945982
+    },
+    {
+      "index": 671,
+      "bound_passed": false,
+      "seconds": 0.16640637400269043
+    },
+    {
+      "index": 672,
+      "bound_passed": true,
+      "seconds": 0.18042914300167467
+    },
+    {
+      "index": 673,
+      "bound_passed": true,
+      "seconds": 0.15758318600273924
+    },
+    {
+      "index": 674,
+      "bound_passed": false,
+      "seconds": 0.15781378600513563
+    },
+    {
+      "index": 675,
+      "bound_passed": true,
+      "seconds": 0.18495681200147374
+    },
+    {
+      "index": 676,
+      "bound_passed": true,
+      "seconds": 0.17286202399554895
+    },
+    {
+      "index": 677,
+      "bound_passed": true,
+      "seconds": 0.16275158500502585
+    },
+    {
+      "index": 678,
+      "bound_passed": true,
+      "seconds": 0.1710211440004059
+    },
+    {
+      "index": 679,
+      "bound_passed": true,
+      "seconds": 0.17810792299860623
+    },
+    {
+      "index": 680,
+      "bound_passed": true,
+      "seconds": 0.16868638500454836
+    },
+    {
+      "index": 681,
+      "bound_passed": true,
+      "seconds": 0.16633128399553243
+    },
+    {
+      "index": 682,
+      "bound_passed": true,
+      "seconds": 0.18171233300381573
+    },
+    {
+      "index": 683,
+      "bound_passed": true,
+      "seconds": 0.16522757499478757
+    },
+    {
+      "index": 684,
+      "bound_passed": false,
+      "seconds": 0.18000825399940368
+    },
+    {
+      "index": 685,
+      "bound_passed": false,
+      "seconds": 0.17981905300257495
+    },
+    {
+      "index": 686,
+      "bound_passed": true,
+      "seconds": 0.17140986400045222
+    },
+    {
+      "index": 687,
+      "bound_passed": true,
+      "seconds": 0.17137041399837472
+    },
+    {
+      "index": 688,
+      "bound_passed": false,
+      "seconds": 0.17104733399901306
+    },
+    {
+      "index": 689,
+      "bound_passed": false,
+      "seconds": 0.17879734500456834
+    },
+    {
+      "index": 690,
+      "bound_passed": true,
+      "seconds": 0.15936172399960924
+    },
+    {
+      "index": 691,
+      "bound_passed": false,
+      "seconds": 0.16632969499914907
+    },
+    {
+      "index": 692,
+      "bound_passed": true,
+      "seconds": 0.29008928300027037
+    },
+    {
+      "index": 693,
+      "bound_passed": true,
+      "seconds": 0.1992838619989925
+    },
+    {
+      "index": 694,
+      "bound_passed": true,
+      "seconds": 0.17468763299984857
+    },
+    {
+      "index": 695,
+      "bound_passed": true,
+      "seconds": 0.18633654400036903
+    },
+    {
+      "index": 696,
+      "bound_passed": true,
+      "seconds": 0.1817294229986146
+    },
+    {
+      "index": 697,
+      "bound_passed": true,
+      "seconds": 0.1835426230027224
+    },
+    {
+      "index": 698,
+      "bound_passed": true,
+      "seconds": 0.16870902499795193
+    },
+    {
+      "index": 699,
+      "bound_passed": false,
+      "seconds": 0.1852141519993893
+    },
+    {
+      "index": 700,
+      "bound_passed": true,
+      "seconds": 0.1791436839994276
+    },
+    {
+      "index": 701,
+      "bound_passed": true,
+      "seconds": 0.16635893499915255
+    },
+    {
+      "index": 702,
+      "bound_passed": true,
+      "seconds": 0.18164430299657397
+    },
+    {
+      "index": 703,
+      "bound_passed": true,
+      "seconds": 0.18602052300411742
+    },
+    {
+      "index": 704,
+      "bound_passed": true,
+      "seconds": 0.18345496300025843
+    },
+    {
+      "index": 705,
+      "bound_passed": true,
+      "seconds": 0.17876196400175104
+    },
+    {
+      "index": 706,
+      "bound_passed": true,
+      "seconds": 0.1783766930020647
+    },
+    {
+      "index": 707,
+      "bound_passed": false,
+      "seconds": 0.1966771229999722
+    },
+    {
+      "index": 708,
+      "bound_passed": true,
+      "seconds": 0.17797262300155126
+    },
+    {
+      "index": 709,
+      "bound_passed": true,
+      "seconds": 0.18779614300001413
+    },
+    {
+      "index": 710,
+      "bound_passed": true,
+      "seconds": 0.1801693230008823
+    },
+    {
+      "index": 711,
+      "bound_passed": true,
+      "seconds": 0.17580824399919948
+    },
+    {
+      "index": 712,
+      "bound_passed": false,
+      "seconds": 0.1701342449960066
+    },
+    {
+      "index": 713,
+      "bound_passed": true,
+      "seconds": 0.17145643399999244
+    },
+    {
+      "index": 714,
+      "bound_passed": false,
+      "seconds": 0.1789672930026427
+    },
+    {
+      "index": 715,
+      "bound_passed": true,
+      "seconds": 0.17576272500446066
+    },
+    {
+      "index": 716,
+      "bound_passed": true,
+      "seconds": 0.18405849200644298
+    },
+    {
+      "index": 717,
+      "bound_passed": false,
+      "seconds": 0.16459706499881577
+    },
+    {
+      "index": 718,
+      "bound_passed": true,
+      "seconds": 0.1793911040003877
+    },
+    {
+      "index": 719,
+      "bound_passed": true,
+      "seconds": 0.19428453300497495
+    },
+    {
+      "index": 720,
+      "bound_passed": false,
+      "seconds": 0.2713819240016164
+    },
+    {
+      "index": 721,
+      "bound_passed": false,
+      "seconds": 0.16852905599807855
+    },
+    {
+      "index": 722,
+      "bound_passed": true,
+      "seconds": 0.17499266300001182
+    },
+    {
+      "index": 723,
+      "bound_passed": false,
+      "seconds": 0.17151987399847712
+    },
+    {
+      "index": 724,
+      "bound_passed": true,
+      "seconds": 0.1781703450033092
+    },
+    {
+      "index": 725,
+      "bound_passed": true,
+      "seconds": 0.20342842099489644
+    },
+    {
+      "index": 726,
+      "bound_passed": false,
+      "seconds": 0.17015236400038702
+    },
+    {
+      "index": 727,
+      "bound_passed": true,
+      "seconds": 0.17571888400561875
+    },
+    {
+      "index": 728,
+      "bound_passed": false,
+      "seconds": 0.17351580499962438
+    },
+    {
+      "index": 729,
+      "bound_passed": false,
+      "seconds": 0.17993040299916174
+    },
+    {
+      "index": 730,
+      "bound_passed": false,
+      "seconds": 0.17560485399735626
+    },
+    {
+      "index": 731,
+      "bound_passed": true,
+      "seconds": 0.17521551399840973
+    },
+    {
+      "index": 732,
+      "bound_passed": true,
+      "seconds": 0.17859461400075816
+    },
+    {
+      "index": 733,
+      "bound_passed": true,
+      "seconds": 0.17774249400099507
+    },
+    {
+      "index": 734,
+      "bound_passed": false,
+      "seconds": 0.1790395640055067
+    },
+    {
+      "index": 735,
+      "bound_passed": true,
+      "seconds": 0.18238103299518116
+    },
+    {
+      "index": 736,
+      "bound_passed": true,
+      "seconds": 0.17428333400312113
+    },
+    {
+      "index": 737,
+      "bound_passed": true,
+      "seconds": 0.16481559500243748
+    },
+    {
+      "index": 738,
+      "bound_passed": false,
+      "seconds": 0.17057300400483655
+    },
+    {
+      "index": 739,
+      "bound_passed": true,
+      "seconds": 0.17199935599637683
+    },
+    {
+      "index": 740,
+      "bound_passed": false,
+      "seconds": 0.17874121299973922
+    },
+    {
+      "index": 741,
+      "bound_passed": false,
+      "seconds": 0.18049454400170362
+    },
+    {
+      "index": 742,
+      "bound_passed": true,
+      "seconds": 0.16508730500208912
+    },
+    {
+      "index": 743,
+      "bound_passed": true,
+      "seconds": 0.18217053300031694
+    },
+    {
+      "index": 744,
+      "bound_passed": true,
+      "seconds": 0.17073530500056222
+    },
+    {
+      "index": 745,
+      "bound_passed": true,
+      "seconds": 0.1765707439990365
+    },
+    {
+      "index": 746,
+      "bound_passed": true,
+      "seconds": 0.18161001300177304
+    },
+    {
+      "index": 747,
+      "bound_passed": true,
+      "seconds": 0.28185693499835907
+    },
+    {
+      "index": 748,
+      "bound_passed": false,
+      "seconds": 0.17155031400034204
+    },
+    {
+      "index": 749,
+      "bound_passed": true,
+      "seconds": 0.1947958929958986
+    },
+    {
+      "index": 750,
+      "bound_passed": true,
+      "seconds": 0.1581614750029985
+    },
+    {
+      "index": 751,
+      "bound_passed": true,
+      "seconds": 0.176638204997289
+    },
+    {
+      "index": 752,
+      "bound_passed": true,
+      "seconds": 0.17280353399837622
+    },
+    {
+      "index": 753,
+      "bound_passed": true,
+      "seconds": 0.16783078399748774
+    },
+    {
+      "index": 754,
+      "bound_passed": true,
+      "seconds": 0.1882796030040481
+    },
+    {
+      "index": 755,
+      "bound_passed": true,
+      "seconds": 0.18880787400121335
+    },
+    {
+      "index": 756,
+      "bound_passed": true,
+      "seconds": 0.18093534399667988
+    },
+    {
+      "index": 757,
+      "bound_passed": true,
+      "seconds": 0.17694993400073145
+    },
+    {
+      "index": 758,
+      "bound_passed": true,
+      "seconds": 0.1741672939970158
+    },
+    {
+      "index": 759,
+      "bound_passed": true,
+      "seconds": 0.1743423649968463
+    },
+    {
+      "index": 760,
+      "bound_passed": false,
+      "seconds": 0.1766020830036723
+    },
+    {
+      "index": 761,
+      "bound_passed": true,
+      "seconds": 0.1813534239990986
+    },
+    {
+      "index": 762,
+      "bound_passed": true,
+      "seconds": 0.16448548499465687
+    },
+    {
+      "index": 763,
+      "bound_passed": false,
+      "seconds": 0.18561060300271492
+    },
+    {
+      "index": 764,
+      "bound_passed": true,
+      "seconds": 0.18562184400070691
+    },
+    {
+      "index": 765,
+      "bound_passed": true,
+      "seconds": 0.18173065400333144
+    },
+    {
+      "index": 766,
+      "bound_passed": true,
+      "seconds": 0.17269760400085943
+    },
+    {
+      "index": 767,
+      "bound_passed": true,
+      "seconds": 0.19083566300105304
+    },
+    {
+      "index": 768,
+      "bound_passed": true,
+      "seconds": 0.1827856529998826
+    },
+    {
+      "index": 769,
+      "bound_passed": true,
+      "seconds": 0.18239768400235334
+    },
+    {
+      "index": 770,
+      "bound_passed": true,
+      "seconds": 0.1670769550037221
+    },
+    {
+      "index": 771,
+      "bound_passed": false,
+      "seconds": 0.16548293599771569
+    },
+    {
+      "index": 772,
+      "bound_passed": true,
+      "seconds": 0.18229827299364842
+    },
+    {
+      "index": 773,
+      "bound_passed": true,
+      "seconds": 0.1733579740030109
+    },
+    {
+      "index": 774,
+      "bound_passed": false,
+      "seconds": 0.2592647470009979
+    },
+    {
+      "index": 775,
+      "bound_passed": true,
+      "seconds": 0.15986110600351822
+    },
+    {
+      "index": 776,
+      "bound_passed": true,
+      "seconds": 0.16564865600230405
+    },
+    {
+      "index": 777,
+      "bound_passed": true,
+      "seconds": 0.16812517400103388
+    },
+    {
+      "index": 778,
+      "bound_passed": true,
+      "seconds": 0.16085602499515517
+    },
+    {
+      "index": 779,
+      "bound_passed": false,
+      "seconds": 0.17261708500154782
+    },
+    {
+      "index": 780,
+      "bound_passed": false,
+      "seconds": 0.16491987500194227
+    },
+    {
+      "index": 781,
+      "bound_passed": false,
+      "seconds": 0.17394935499760322
+    },
+    {
+      "index": 782,
+      "bound_passed": true,
+      "seconds": 0.16528473499784013
+    },
+    {
+      "index": 783,
+      "bound_passed": true,
+      "seconds": 0.17397887499828357
+    },
+    {
+      "index": 784,
+      "bound_passed": true,
+      "seconds": 0.16754309499810915
+    },
+    {
+      "index": 785,
+      "bound_passed": true,
+      "seconds": 0.16270533499482553
+    },
+    {
+      "index": 786,
+      "bound_passed": true,
+      "seconds": 0.16596021500299685
+    },
+    {
+      "index": 787,
+      "bound_passed": false,
+      "seconds": 0.17167678499390604
+    },
+    {
+      "index": 788,
+      "bound_passed": true,
+      "seconds": 0.17051720599556575
+    },
+    {
+      "index": 789,
+      "bound_passed": true,
+      "seconds": 0.17385470300359884
+    },
+    {
+      "index": 790,
+      "bound_passed": true,
+      "seconds": 0.17847295500541804
+    },
+    {
+      "index": 791,
+      "bound_passed": false,
+      "seconds": 0.16736087499884889
+    },
+    {
+      "index": 792,
+      "bound_passed": true,
+      "seconds": 0.16406949500378687
+    },
+    {
+      "index": 793,
+      "bound_passed": true,
+      "seconds": 0.18190295400563627
+    },
+    {
+      "index": 794,
+      "bound_passed": true,
+      "seconds": 0.16432903499662643
+    },
+    {
+      "index": 795,
+      "bound_passed": false,
+      "seconds": 0.1627199560025474
+    },
+    {
+      "index": 796,
+      "bound_passed": true,
+      "seconds": 0.16372031499486184
+    },
+    {
+      "index": 797,
+      "bound_passed": false,
+      "seconds": 0.218448031002481
+    },
+    {
+      "index": 798,
+      "bound_passed": true,
+      "seconds": 0.1832716540011461
+    },
+    {
+      "index": 799,
+      "bound_passed": true,
+      "seconds": 0.16895681499590864
+    },
+    {
+      "index": 800,
+      "bound_passed": false,
+      "seconds": 0.1712602240004344
+    },
+    {
+      "index": 801,
+      "bound_passed": false,
+      "seconds": 0.15851592700346373
+    },
+    {
+      "index": 802,
+      "bound_passed": true,
+      "seconds": 0.25847520700335735
+    },
+    {
+      "index": 803,
+      "bound_passed": true,
+      "seconds": 0.16087905500171473
+    },
+    {
+      "index": 804,
+      "bound_passed": false,
+      "seconds": 0.16677992600307334
+    },
+    {
+      "index": 805,
+      "bound_passed": true,
+      "seconds": 0.17908305399760138
+    },
+    {
+      "index": 806,
+      "bound_passed": false,
+      "seconds": 0.1816684140067082
+    },
+    {
+      "index": 807,
+      "bound_passed": true,
+      "seconds": 0.16423774500435684
+    },
+    {
+      "index": 808,
+      "bound_passed": true,
+      "seconds": 0.16415971600508783
+    },
+    {
+      "index": 809,
+      "bound_passed": true,
+      "seconds": 0.1781422139974893
+    },
+    {
+      "index": 810,
+      "bound_passed": false,
+      "seconds": 0.17126476400153479
+    },
+    {
+      "index": 811,
+      "bound_passed": true,
+      "seconds": 0.16670175600302173
+    },
+    {
+      "index": 812,
+      "bound_passed": true,
+      "seconds": 0.16486608500417788
+    },
+    {
+      "index": 813,
+      "bound_passed": true,
+      "seconds": 0.16777368600014597
+    },
+    {
+      "index": 814,
+      "bound_passed": true,
+      "seconds": 0.16709906500182115
+    },
+    {
+      "index": 815,
+      "bound_passed": true,
+      "seconds": 0.1681924450022052
+    },
+    {
+      "index": 816,
+      "bound_passed": true,
+      "seconds": 0.15993565599637805
+    },
+    {
+      "index": 817,
+      "bound_passed": false,
+      "seconds": 0.16377114500210155
+    },
+    {
+      "index": 818,
+      "bound_passed": true,
+      "seconds": 0.1730398450017674
+    },
+    {
+      "index": 819,
+      "bound_passed": true,
+      "seconds": 0.16931425599614158
+    },
+    {
+      "index": 820,
+      "bound_passed": true,
+      "seconds": 0.1704670140024973
+    },
+    {
+      "index": 821,
+      "bound_passed": true,
+      "seconds": 0.166070695995586
+    },
+    {
+      "index": 822,
+      "bound_passed": true,
+      "seconds": 0.1735377340010018
+    },
+    {
+      "index": 823,
+      "bound_passed": true,
+      "seconds": 0.15549097600160167
+    },
+    {
+      "index": 824,
+      "bound_passed": true,
+      "seconds": 0.1863644640034181
+    },
+    {
+      "index": 825,
+      "bound_passed": true,
+      "seconds": 0.17073165500187315
+    },
+    {
+      "index": 826,
+      "bound_passed": true,
+      "seconds": 0.17829243400046835
+    },
+    {
+      "index": 827,
+      "bound_passed": false,
+      "seconds": 0.17710359499324113
+    },
+    {
+      "index": 828,
+      "bound_passed": true,
+      "seconds": 0.17283709500043187
+    },
+    {
+      "index": 829,
+      "bound_passed": false,
+      "seconds": 0.2563018170039868
+    },
+    {
+      "index": 830,
+      "bound_passed": false,
+      "seconds": 0.18912090300000273
+    },
+    {
+      "index": 831,
+      "bound_passed": true,
+      "seconds": 0.18159552400175016
+    },
+    {
+      "index": 832,
+      "bound_passed": false,
+      "seconds": 0.1761880949998158
+    },
+    {
+      "index": 833,
+      "bound_passed": true,
+      "seconds": 0.1733518949986319
+    },
+    {
+      "index": 834,
+      "bound_passed": false,
+      "seconds": 0.17439427499630256
+    },
+    {
+      "index": 835,
+      "bound_passed": true,
+      "seconds": 0.18618805300502572
+    },
+    {
+      "index": 836,
+      "bound_passed": true,
+      "seconds": 0.1786256039995351
+    },
+    {
+      "index": 837,
+      "bound_passed": false,
+      "seconds": 0.17263716500019655
+    },
+    {
+      "index": 838,
+      "bound_passed": true,
+      "seconds": 0.17787876499642152
+    },
+    {
+      "index": 839,
+      "bound_passed": false,
+      "seconds": 0.17536241399648134
+    },
+    {
+      "index": 840,
+      "bound_passed": true,
+      "seconds": 0.17822779500420438
+    },
+    {
+      "index": 841,
+      "bound_passed": true,
+      "seconds": 0.17960388500068802
+    },
+    {
+      "index": 842,
+      "bound_passed": true,
+      "seconds": 0.17532830400159582
+    },
+    {
+      "index": 843,
+      "bound_passed": true,
+      "seconds": 0.17227698499482358
+    },
+    {
+      "index": 844,
+      "bound_passed": false,
+      "seconds": 0.17978587400284596
+    },
+    {
+      "index": 845,
+      "bound_passed": true,
+      "seconds": 0.16655048599932343
+    },
+    {
+      "index": 846,
+      "bound_passed": false,
+      "seconds": 0.18655945399950724
+    },
+    {
+      "index": 847,
+      "bound_passed": true,
+      "seconds": 0.17610618499747943
+    },
+    {
+      "index": 848,
+      "bound_passed": true,
+      "seconds": 0.18257330400228966
+    },
+    {
+      "index": 849,
+      "bound_passed": false,
+      "seconds": 0.16288767499645473
+    },
+    {
+      "index": 850,
+      "bound_passed": true,
+      "seconds": 0.18433469400042668
+    },
+    {
+      "index": 851,
+      "bound_passed": true,
+      "seconds": 0.1713344559975667
+    },
+    {
+      "index": 852,
+      "bound_passed": true,
+      "seconds": 0.1835836929967627
+    },
+    {
+      "index": 853,
+      "bound_passed": true,
+      "seconds": 0.17206436499691335
+    },
+    {
+      "index": 854,
+      "bound_passed": true,
+      "seconds": 0.1550478959979955
+    },
+    {
+      "index": 855,
+      "bound_passed": true,
+      "seconds": 0.17153173600672744
+    },
+    {
+      "index": 856,
+      "bound_passed": true,
+      "seconds": 0.2687966859957669
+    },
+    {
+      "index": 857,
+      "bound_passed": false,
+      "seconds": 0.16616133600473404
+    },
+    {
+      "index": 858,
+      "bound_passed": true,
+      "seconds": 0.1662394349987153
+    },
+    {
+      "index": 859,
+      "bound_passed": true,
+      "seconds": 0.18005585500213783
+    },
+    {
+      "index": 860,
+      "bound_passed": true,
+      "seconds": 0.17155848500260618
+    },
+    {
+      "index": 861,
+      "bound_passed": true,
+      "seconds": 0.17058446500595892
+    },
+    {
+      "index": 862,
+      "bound_passed": true,
+      "seconds": 0.16942387499875622
+    },
+    {
+      "index": 863,
+      "bound_passed": false,
+      "seconds": 0.16984402500384022
+    },
+    {
+      "index": 864,
+      "bound_passed": true,
+      "seconds": 0.17232579499977874
+    },
+    {
+      "index": 865,
+      "bound_passed": true,
+      "seconds": 0.17112495499895886
+    },
+    {
+      "index": 866,
+      "bound_passed": false,
+      "seconds": 0.16806754600111162
+    },
+    {
+      "index": 867,
+      "bound_passed": true,
+      "seconds": 0.1785604150063591
+    },
+    {
+      "index": 868,
+      "bound_passed": true,
+      "seconds": 0.17178478500136407
+    },
+    {
+      "index": 869,
+      "bound_passed": true,
+      "seconds": 0.17522936499881325
+    },
+    {
+      "index": 870,
+      "bound_passed": false,
+      "seconds": 0.17239530500228284
+    },
+    {
+      "index": 871,
+      "bound_passed": true,
+      "seconds": 0.15321380700333975
+    },
+    {
+      "index": 872,
+      "bound_passed": false,
+      "seconds": 0.17092924500320805
+    },
+    {
+      "index": 873,
+      "bound_passed": true,
+      "seconds": 0.16064440600166563
+    },
+    {
+      "index": 874,
+      "bound_passed": true,
+      "seconds": 0.16981917600060115
+    },
+    {
+      "index": 875,
+      "bound_passed": true,
+      "seconds": 0.1688496650021989
+    },
+    {
+      "index": 876,
+      "bound_passed": false,
+      "seconds": 0.16577341499942122
+    },
+    {
+      "index": 877,
+      "bound_passed": false,
+      "seconds": 0.1757672560052015
+    },
+    {
+      "index": 878,
+      "bound_passed": true,
+      "seconds": 0.1784869340044679
+    },
+    {
+      "index": 879,
+      "bound_passed": true,
+      "seconds": 0.181045423996693
+    },
+    {
+      "index": 880,
+      "bound_passed": true,
+      "seconds": 0.17737462399963988
+    },
+    {
+      "index": 881,
+      "bound_passed": false,
+      "seconds": 0.17855302600219147
+    },
+    {
+      "index": 882,
+      "bound_passed": false,
+      "seconds": 0.17466835500090383
+    },
+    {
+      "index": 883,
+      "bound_passed": false,
+      "seconds": 0.16774670500308275
+    },
+    {
+      "index": 884,
+      "bound_passed": false,
+      "seconds": 0.2607136580045335
+    },
+    {
+      "index": 885,
+      "bound_passed": true,
+      "seconds": 0.17399855500116246
+    },
+    {
+      "index": 886,
+      "bound_passed": true,
+      "seconds": 0.16410793500108412
+    },
+    {
+      "index": 887,
+      "bound_passed": true,
+      "seconds": 0.17260406599962153
+    },
+    {
+      "index": 888,
+      "bound_passed": true,
+      "seconds": 0.1689675549932872
+    },
+    {
+      "index": 889,
+      "bound_passed": true,
+      "seconds": 0.17863611500069965
+    },
+    {
+      "index": 890,
+      "bound_passed": false,
+      "seconds": 0.16651386499870569
+    },
+    {
+      "index": 891,
+      "bound_passed": true,
+      "seconds": 0.15459656700113555
+    },
+    {
+      "index": 892,
+      "bound_passed": true,
+      "seconds": 0.1680665149979177
+    },
+    {
+      "index": 893,
+      "bound_passed": false,
+      "seconds": 0.17199398599768756
+    },
+    {
+      "index": 894,
+      "bound_passed": false,
+      "seconds": 0.16512002499803202
+    },
+    {
+      "index": 895,
+      "bound_passed": true,
+      "seconds": 0.17824303600355051
+    },
+    {
+      "index": 896,
+      "bound_passed": false,
+      "seconds": 0.16271842599962838
+    },
+    {
+      "index": 897,
+      "bound_passed": true,
+      "seconds": 0.17287132500496227
+    },
+    {
+      "index": 898,
+      "bound_passed": false,
+      "seconds": 0.17712954399758019
+    },
+    {
+      "index": 899,
+      "bound_passed": true,
+      "seconds": 0.18429402500623837
+    },
+    {
+      "index": 900,
+      "bound_passed": false,
+      "seconds": 0.17926992400316522
+    },
+    {
+      "index": 901,
+      "bound_passed": true,
+      "seconds": 0.167351256000984
+    },
+    {
+      "index": 902,
+      "bound_passed": true,
+      "seconds": 0.17289586499828147
+    },
+    {
+      "index": 903,
+      "bound_passed": true,
+      "seconds": 0.16561451600136934
+    },
+    {
+      "index": 904,
+      "bound_passed": true,
+      "seconds": 0.1751616350011318
+    },
+    {
+      "index": 905,
+      "bound_passed": true,
+      "seconds": 0.16948868599865818
+    },
+    {
+      "index": 906,
+      "bound_passed": false,
+      "seconds": 0.1675957159968675
+    },
+    {
+      "index": 907,
+      "bound_passed": true,
+      "seconds": 0.18073219399957452
+    },
+    {
+      "index": 908,
+      "bound_passed": true,
+      "seconds": 0.18123893500160193
+    },
+    {
+      "index": 909,
+      "bound_passed": true,
+      "seconds": 0.18633277299522888
+    },
+    {
+      "index": 910,
+      "bound_passed": true,
+      "seconds": 0.1657110360029037
+    },
+    {
+      "index": 911,
+      "bound_passed": true,
+      "seconds": 0.2723437169988756
+    },
+    {
+      "index": 912,
+      "bound_passed": true,
+      "seconds": 0.16717327499645762
+    },
+    {
+      "index": 913,
+      "bound_passed": true,
+      "seconds": 0.16785145699395798
+    },
+    {
+      "index": 914,
+      "bound_passed": true,
+      "seconds": 0.17862621400126955
+    },
+    {
+      "index": 915,
+      "bound_passed": false,
+      "seconds": 0.1786429949934245
+    },
+    {
+      "index": 916,
+      "bound_passed": true,
+      "seconds": 0.17089549600495957
+    },
+    {
+      "index": 917,
+      "bound_passed": true,
+      "seconds": 0.17885065399605082
+    },
+    {
+      "index": 918,
+      "bound_passed": true,
+      "seconds": 0.18450279499666067
+    },
+    {
+      "index": 919,
+      "bound_passed": false,
+      "seconds": 0.17207741500169504
+    },
+    {
+      "index": 920,
+      "bound_passed": true,
+      "seconds": 0.19041874400136294
+    },
+    {
+      "index": 921,
+      "bound_passed": true,
+      "seconds": 0.166254495998146
+    },
+    {
+      "index": 922,
+      "bound_passed": true,
+      "seconds": 0.16566447600052925
+    },
+    {
+      "index": 923,
+      "bound_passed": true,
+      "seconds": 0.16863341499993112
+    },
+    {
+      "index": 924,
+      "bound_passed": false,
+      "seconds": 0.17748724500415847
+    },
+    {
+      "index": 925,
+      "bound_passed": true,
+      "seconds": 0.16934800599847222
+    },
+    {
+      "index": 926,
+      "bound_passed": false,
+      "seconds": 0.17475402499985648
+    },
+    {
+      "index": 927,
+      "bound_passed": true,
+      "seconds": 0.16713666600116994
+    },
+    {
+      "index": 928,
+      "bound_passed": true,
+      "seconds": 0.17094619500130648
+    },
+    {
+      "index": 929,
+      "bound_passed": true,
+      "seconds": 0.18475377499999013
+    },
+    {
+      "index": 930,
+      "bound_passed": false,
+      "seconds": 0.20100943199940957
+    },
+    {
+      "index": 931,
+      "bound_passed": true,
+      "seconds": 0.18343052500131307
+    },
+    {
+      "index": 932,
+      "bound_passed": false,
+      "seconds": 0.17011127500154544
+    },
+    {
+      "index": 933,
+      "bound_passed": true,
+      "seconds": 0.16629543599992758
+    },
+    {
+      "index": 934,
+      "bound_passed": true,
+      "seconds": 0.17390829599753488
+    },
+    {
+      "index": 935,
+      "bound_passed": true,
+      "seconds": 0.1692615560023114
+    },
+    {
+      "index": 936,
+      "bound_passed": true,
+      "seconds": 0.1744371139939176
+    },
+    {
+      "index": 937,
+      "bound_passed": true,
+      "seconds": 0.16397085700009484
+    },
+    {
+      "index": 938,
+      "bound_passed": false,
+      "seconds": 0.2616659779960173
+    },
+    {
+      "index": 939,
+      "bound_passed": false,
+      "seconds": 0.16219112599355867
+    },
+    {
+      "index": 940,
+      "bound_passed": true,
+      "seconds": 0.1754756950031151
+    },
+    {
+      "index": 941,
+      "bound_passed": true,
+      "seconds": 0.17627013500168687
+    },
+    {
+      "index": 942,
+      "bound_passed": true,
+      "seconds": 0.16846570699999575
+    },
+    {
+      "index": 943,
+      "bound_passed": false,
+      "seconds": 0.17867330399894854
+    },
+    {
+      "index": 944,
+      "bound_passed": false,
+      "seconds": 0.17459980599960545
+    },
+    {
+      "index": 945,
+      "bound_passed": true,
+      "seconds": 0.1652838759982842
+    },
+    {
+      "index": 946,
+      "bound_passed": true,
+      "seconds": 0.1739464450001833
+    },
+    {
+      "index": 947,
+      "bound_passed": false,
+      "seconds": 0.17429243600054178
+    },
+    {
+      "index": 948,
+      "bound_passed": true,
+      "seconds": 0.1774587940017227
+    },
+    {
+      "index": 949,
+      "bound_passed": true,
+      "seconds": 0.17788341599953128
+    },
+    {
+      "index": 950,
+      "bound_passed": false,
+      "seconds": 0.17179640499671223
+    },
+    {
+      "index": 951,
+      "bound_passed": false,
+      "seconds": 0.168180435000977
+    },
+    {
+      "index": 952,
+      "bound_passed": false,
+      "seconds": 0.1714264560068841
+    },
+    {
+      "index": 953,
+      "bound_passed": true,
+      "seconds": 0.17381250499602174
+    },
+    {
+      "index": 954,
+      "bound_passed": true,
+      "seconds": 0.17684037599974545
+    },
+    {
+      "index": 955,
+      "bound_passed": true,
+      "seconds": 0.16863230599847157
+    },
+    {
+      "index": 956,
+      "bound_passed": false,
+      "seconds": 0.15985108599852538
+    },
+    {
+      "index": 957,
+      "bound_passed": false,
+      "seconds": 0.16353988600167213
+    },
+    {
+      "index": 958,
+      "bound_passed": true,
+      "seconds": 0.1649155570048606
+    },
+    {
+      "index": 959,
+      "bound_passed": false,
+      "seconds": 0.17710234499827493
+    },
+    {
+      "index": 960,
+      "bound_passed": false,
+      "seconds": 0.17545993600651855
+    },
+    {
+      "index": 961,
+      "bound_passed": true,
+      "seconds": 0.17666205400018953
+    },
+    {
+      "index": 962,
+      "bound_passed": false,
+      "seconds": 0.16918163700029254
+    },
+    {
+      "index": 963,
+      "bound_passed": true,
+      "seconds": 0.1863786940011778
+    },
+    {
+      "index": 964,
+      "bound_passed": true,
+      "seconds": 0.1881042230015737
+    },
+    {
+      "index": 965,
+      "bound_passed": false,
+      "seconds": 0.17354757599969162
+    },
+    {
+      "index": 966,
+      "bound_passed": true,
+      "seconds": 0.2677034369989997
+    },
+    {
+      "index": 967,
+      "bound_passed": true,
+      "seconds": 0.18815521500073373
+    },
+    {
+      "index": 968,
+      "bound_passed": true,
+      "seconds": 0.17558783500135178
+    },
+    {
+      "index": 969,
+      "bound_passed": false,
+      "seconds": 0.171948135997809
+    },
+    {
+      "index": 970,
+      "bound_passed": true,
+      "seconds": 0.1814842449966818
+    },
+    {
+      "index": 971,
+      "bound_passed": true,
+      "seconds": 0.17398395600321237
+    },
+    {
+      "index": 972,
+      "bound_passed": true,
+      "seconds": 0.150160457000311
+    },
+    {
+      "index": 973,
+      "bound_passed": true,
+      "seconds": 0.16775913600577042
+    },
+    {
+      "index": 974,
+      "bound_passed": true,
+      "seconds": 0.17453935599769466
+    },
+    {
+      "index": 975,
+      "bound_passed": false,
+      "seconds": 0.1803135640002438
+    },
+    {
+      "index": 976,
+      "bound_passed": true,
+      "seconds": 0.16500492700288305
+    },
+    {
+      "index": 977,
+      "bound_passed": true,
+      "seconds": 0.16885355600243201
+    },
+    {
+      "index": 978,
+      "bound_passed": true,
+      "seconds": 0.16745194500254001
+    },
+    {
+      "index": 979,
+      "bound_passed": true,
+      "seconds": 0.17963444500492187
+    },
+    {
+      "index": 980,
+      "bound_passed": true,
+      "seconds": 0.18023364600230707
+    },
+    {
+      "index": 981,
+      "bound_passed": true,
+      "seconds": 0.15654180700221332
+    },
+    {
+      "index": 982,
+      "bound_passed": false,
+      "seconds": 0.16435434600134613
+    },
+    {
+      "index": 983,
+      "bound_passed": true,
+      "seconds": 0.1835946339997463
+    },
+    {
+      "index": 984,
+      "bound_passed": true,
+      "seconds": 0.18688930500502465
+    },
+    {
+      "index": 985,
+      "bound_passed": true,
+      "seconds": 0.1640069860004587
+    },
+    {
+      "index": 986,
+      "bound_passed": true,
+      "seconds": 0.1670966169986059
+    },
+    {
+      "index": 987,
+      "bound_passed": true,
+      "seconds": 0.17915619500126923
+    },
+    {
+      "index": 988,
+      "bound_passed": true,
+      "seconds": 0.18552275499678217
+    },
+    {
+      "index": 989,
+      "bound_passed": true,
+      "seconds": 0.16893879499548348
+    },
+    {
+      "index": 990,
+      "bound_passed": false,
+      "seconds": 0.1809123749990249
+    },
+    {
+      "index": 991,
+      "bound_passed": false,
+      "seconds": 0.18167230499966536
+    },
+    {
+      "index": 992,
+      "bound_passed": true,
+      "seconds": 0.18057086600310868
+    },
+    {
+      "index": 993,
+      "bound_passed": true,
+      "seconds": 0.27466404699953273
+    },
+    {
+      "index": 994,
+      "bound_passed": true,
+      "seconds": 0.17586315499647753
+    },
+    {
+      "index": 995,
+      "bound_passed": true,
+      "seconds": 0.16224395699828165
+    },
+    {
+      "index": 996,
+      "bound_passed": true,
+      "seconds": 0.16182179600582458
+    },
+    {
+      "index": 997,
+      "bound_passed": true,
+      "seconds": 0.16521297600411344
+    },
+    {
+      "index": 998,
+      "bound_passed": false,
+      "seconds": 0.17678805600007763
+    },
+    {
+      "index": 999,
+      "bound_passed": false,
+      "seconds": 0.17093312599899946
+    }
+  ],
+  "exact_bound_passed": 665,
+  "generation_seconds": 174.5574978029981,
+  "median_example_seconds": 0.17154056250365102,
+  "lean_checks": 0
+}

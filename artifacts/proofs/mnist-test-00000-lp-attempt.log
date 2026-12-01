@@ -1,0 +1,6 @@
+
+real	8m1.017s
+user	1m24.548s
+sys	0m30.998s
+
+Stopped by the 480-second wall-clock limit (exit 124). No Lean theorem was recorded for this LP witness.

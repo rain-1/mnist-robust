@@ -1,0 +1,5 @@
+Running as unit: mnist-digit-lean.scope; invocation ID: 18ad2af0e60649c68d1a1183aef9dc76
+tiny-baseline  0/20 exact bounds passed
+tiny-dual  12/20 exact bounds passed
+Result=oom-kill
+MemoryPeak=4294967296

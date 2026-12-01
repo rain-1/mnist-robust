@@ -1,0 +1,147 @@
+{
+  "dataset": "MNIST",
+  "split": "test",
+  "selection": "indices 0 through 9999",
+  "epsilon_radii": [
+    "1/10"
+  ],
+  "device": "cpu",
+  "attack_seed": 42,
+  "attack_steps": 100,
+  "attack_restarts": 10,
+  "attack_step_size": "epsilon / 10",
+  "numeric_margin_tolerance": 1e-06,
+  "quantisation_bits": null,
+  "models": {
+    "baseline": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9795,
+        "empirical_robust_accuracy": 0.0156,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.0,
+        "stable_relu_fraction": 0.0521453125,
+        "formally_verified_accuracy": null,
+        "seconds": 30.97667447400454
+      }
+    ],
+    "pgd": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9857,
+        "empirical_robust_accuracy": 0.8908,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.0,
+        "stable_relu_fraction": 0.26871822916666666,
+        "formally_verified_accuracy": null,
+        "seconds": 30.325982784997905
+      }
+    ],
+    "ibp": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9614,
+        "empirical_robust_accuracy": 0.8873,
+        "ibp_certified_accuracy": 0.8492,
+        "dual_certified_accuracy": 0.736,
+        "stable_relu_fraction": 0.8936286458333333,
+        "formally_verified_accuracy": null,
+        "seconds": 30.022576203002245
+      }
+    ],
+    "dual": [
+      {
+        "epsilon": 0.1,
+        "examples": 10000,
+        "clean_accuracy": 0.9648,
+        "empirical_robust_accuracy": 0.8797,
+        "ibp_certified_accuracy": 0.0,
+        "dual_certified_accuracy": 0.8398,
+        "stable_relu_fraction": 0.8175333333333333,
+        "formally_verified_accuracy": null,
+        "seconds": 29.448774336997303
+      }
+    ]
+  },
+  "training_configs": {
+    "baseline": {
+      "architecture": "SmallMLP",
+      "method": "baseline",
+      "seed": 42,
+      "batch_size": 128,
+      "epochs": 30,
+      "warmup": 0,
+      "ramp": 0,
+      "epsilon": 0,
+      "robust_weight": 0,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "pgd": {
+      "architecture": "SmallMLP",
+      "method": "pgd",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 60,
+      "warmup": 5,
+      "ramp": 30,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "ibp": {
+      "architecture": "SmallMLP",
+      "method": "ibp",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 60,
+      "warmup": 5,
+      "ramp": 30,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    },
+    "dual": {
+      "architecture": "SmallMLP",
+      "method": "dual",
+      "seed": 42,
+      "batch_size": 64,
+      "epochs": 60,
+      "warmup": 5,
+      "ramp": 30,
+      "epsilon": 0.1,
+      "robust_weight": 0.85,
+      "learning_rate": 0.001,
+      "pgd_steps": 7,
+      "workers": 0,
+      "runtime": {
+        "device": "cpu",
+        "threads": 2,
+        "torch": "2.15.0+cu132"
+      }
+    }
+  }
+}

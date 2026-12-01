@@ -1,0 +1,4 @@
+'CertifiedMNIST.Tests.valid_example_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedMNIST.Tests.lp_example_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedMNIST.certificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedMNIST.lp_certificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

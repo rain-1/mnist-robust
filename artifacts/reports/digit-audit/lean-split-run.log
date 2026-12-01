@@ -1,0 +1,3 @@
+Running as unit: mnist-digit-lean-split.scope; invocation ID: 852ea079fccc421a9d52240042fadf2c
+tiny-baseline  0/20 exact bounds passed
+tiny-dual  12/20 exact bounds passed
